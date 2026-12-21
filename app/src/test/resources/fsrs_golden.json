@@ -1,0 +1,4140 @@
+{
+ "py_fsrs_version": "6.3.4",
+ "fsrs_algorithm": "FSRS-6",
+ "generated_at": "2026-12-20T12:58:57Z",
+ "seed": 20261220,
+ "case_count": 200,
+ "timezone": "Asia/Shanghai (UTC+08:00); app dueAt = startOfLocalDay(now + interval_days)",
+ "scheduler_config": {
+  "desired_retention": 0.9,
+  "learning_steps": [],
+  "relearning_steps": [],
+  "maximum_interval": 36500,
+  "enable_fuzzing": false
+ },
+ "parameters": [
+  0.212,
+  1.2931,
+  2.3065,
+  8.2956,
+  6.4133,
+  0.8334,
+  3.0194,
+  0.001,
+  1.8722,
+  0.1666,
+  0.796,
+  1.4835,
+  0.0614,
+  0.2629,
+  1.6483,
+  0.6014,
+  1.8729,
+  0.5425,
+  0.0912,
+  0.0658,
+  0.1542
+ ],
+ "cases": [
+  {
+   "word_id": 1,
+   "kind": "first",
+   "rating": 1,
+   "now_ms": 1811135766000,
+   "expected": {
+    "status": "RELEARNING",
+    "stability": 0.212,
+    "difficulty": 6.4133,
+    "scheduled_days": 1.0,
+    "due_at_ms": 1811174400000,
+    "official_due_ms": 1811222166000,
+    "reps": 1,
+    "lapses": 1
+   }
+  },
+  {
+   "word_id": 2,
+   "kind": "review",
+   "rating": 2,
+   "now_ms": 1809581252000,
+   "input": {
+    "status": "RELEARNING",
+    "stability": 43.8545,
+    "difficulty": 4.4822,
+    "last_review_at": 1809581252000,
+    "reps": 5,
+    "lapses": 1
+   },
+   "expected": {
+    "status": "REVIEW",
+    "stability": 43.8545,
+    "difficulty": 6.322255599816838,
+    "scheduled_days": 44.0,
+    "due_at_ms": 1813334400000,
+    "official_due_ms": 1813382852000,
+    "reps": 6,
+    "lapses": 1,
+    "elapsed_days": 0.0
+   }
+  },
+  {
+   "word_id": 3,
+   "kind": "first",
+   "rating": 3,
+   "now_ms": 1810219961000,
+   "expected": {
+    "status": "LEARNING",
+    "stability": 2.3065,
+    "difficulty": 2.118103970459016,
+    "scheduled_days": 2.0,
+    "due_at_ms": 1810310400000,
+    "official_due_ms": 1810392761000,
+    "reps": 1,
+    "lapses": 0
+   }
+  },
+  {
+   "word_id": 4,
+   "kind": "review",
+   "rating": 4,
+   "now_ms": 1811126036000,
+   "input": {
+    "status": "RELEARNING",
+    "stability": 90.6519,
+    "difficulty": 5.8801,
+    "last_review_at": 1811104436000,
+    "reps": 5,
+    "lapses": 1
+   },
+   "expected": {
+    "status": "REVIEW",
+    "stability": 121.80732912585229,
+    "difficulty": 4.488649776636838,
+    "scheduled_days": 122.0,
+    "due_at_ms": 1821628800000,
+    "official_due_ms": 1821666836000,
+    "reps": 6,
+    "lapses": 1,
+    "elapsed_days": 0.25
+   }
+  },
+  {
+   "word_id": 5,
+   "kind": "first",
+   "rating": 1,
+   "now_ms": 1801682106000,
+   "expected": {
+    "status": "RELEARNING",
+    "stability": 0.212,
+    "difficulty": 6.4133,
+    "scheduled_days": 1.0,
+    "due_at_ms": 1801756800000,
+    "official_due_ms": 1801768506000,
+    "reps": 1,
+    "lapses": 1
+   }
+  },
+  {
+   "word_id": 6,
+   "kind": "review",
+   "rating": 2,
+   "now_ms": 1809861376000,
+   "input": {
+    "status": "LEARNING",
+    "stability": 34.7419,
+    "difficulty": 5.3709,
+    "last_review_at": 1809783616000,
+    "reps": 4,
+    "lapses": 0
+   },
+   "expected": {
+    "status": "REVIEW",
+    "stability": 34.7419,
+    "difficulty": 6.912216073236838,
+    "scheduled_days": 35.0,
+    "due_at_ms": 1812816000000,
+    "official_due_ms": 1812885376000,
+    "reps": 5,
+    "lapses": 0,
+    "elapsed_days": 0.9
+   }
+  },
+  {
+   "word_id": 7,
+   "kind": "first",
+   "rating": 3,
+   "now_ms": 1813787811000,
+   "expected": {
+    "status": "LEARNING",
+    "stability": 2.3065,
+    "difficulty": 2.118103970459016,
+    "scheduled_days": 2.0,
+    "due_at_ms": 1813939200000,
+    "official_due_ms": 1813960611000,
+    "reps": 1,
+    "lapses": 0
+   }
+  },
+  {
+   "word_id": 8,
+   "kind": "review",
+   "rating": 4,
+   "now_ms": 1817461814000,
+   "input": {
+    "status": "LEARNING",
+    "stability": 34.5081,
+    "difficulty": 8.1613,
+    "last_review_at": 1817375414000,
+    "reps": 1,
+    "lapses": 0
+   },
+   "expected": {
+    "status": "REVIEW",
+    "stability": 36.78105077637112,
+    "difficulty": 7.53212051271684,
+    "scheduled_days": 37.0,
+    "due_at_ms": 1820592000000,
+    "official_due_ms": 1820658614000,
+    "reps": 2,
+    "lapses": 0,
+    "elapsed_days": 1.0
+   }
+  },
+  {
+   "word_id": 9,
+   "kind": "first",
+   "rating": 1,
+   "now_ms": 1803326908000,
+   "expected": {
+    "status": "RELEARNING",
+    "stability": 0.212,
+    "difficulty": 6.4133,
+    "scheduled_days": 1.0,
+    "due_at_ms": 1803398400000,
+    "official_due_ms": 1803413308000,
+    "reps": 1,
+    "lapses": 1
+   }
+  },
+  {
+   "word_id": 10,
+   "kind": "review",
+   "rating": 2,
+   "now_ms": 1799226708000,
+   "input": {
+    "status": "REVIEW",
+    "stability": 8.6297,
+    "difficulty": 9.3783,
+    "last_review_at": 1799097108000,
+    "reps": 3,
+    "lapses": 2
+   },
+   "expected": {
+    "status": "REVIEW",
+    "stability": 9.133589477598397,
+    "difficulty": 9.572514938076838,
+    "scheduled_days": 9.0,
+    "due_at_ms": 1799942400000,
+    "official_due_ms": 1800004308000,
+    "reps": 4,
+    "lapses": 2,
+    "elapsed_days": 1.5
+   }
+  },
+  {
+   "word_id": 11,
+   "kind": "first",
+   "rating": 3,
+   "now_ms": 1814325069000,
+   "expected": {
+    "status": "LEARNING",
+    "stability": 2.3065,
+    "difficulty": 2.118103970459016,
+    "scheduled_days": 2.0,
+    "due_at_ms": 1814457600000,
+    "official_due_ms": 1814497869000,
+    "reps": 1,
+    "lapses": 0
+   }
+  },
+  {
+   "word_id": 12,
+   "kind": "review",
+   "rating": 4,
+   "now_ms": 1817479376000,
+   "input": {
+    "status": "REVIEW",
+    "stability": 39.3479,
+    "difficulty": 3.9077,
+    "last_review_at": 1817306576000,
+    "reps": 8,
+    "lapses": 0
+   },
+   "expected": {
+    "status": "REVIEW",
+    "stability": 50.341586673673476,
+    "difficulty": 1.8571656104768381,
+    "scheduled_days": 50.0,
+    "due_at_ms": 1821715200000,
+    "official_due_ms": 1821799376000,
+    "reps": 9,
+    "lapses": 0,
+    "elapsed_days": 2.0
+   }
+  },
+  {
+   "word_id": 13,
+   "kind": "first",
+   "rating": 1,
+   "now_ms": 1809986597000,
+   "expected": {
+    "status": "RELEARNING",
+    "stability": 0.212,
+    "difficulty": 6.4133,
+    "scheduled_days": 1.0,
+    "due_at_ms": 1810051200000,
+    "official_due_ms": 1810072997000,
+    "reps": 1,
+    "lapses": 1
+   }
+  },
+  {
+   "word_id": 14,
+   "kind": "review",
+   "rating": 2,
+   "now_ms": 1807612936000,
+   "input": {
+    "status": "RELEARNING",
+    "stability": 116.6333,
+    "difficulty": 8.906,
+    "last_review_at": 1807336456000,
+    "reps": 2,
+    "lapses": 0
+   },
+   "expected": {
+    "status": "REVIEW",
+    "stability": 117.95399339093039,
+    "difficulty": 9.258980188896837,
+    "scheduled_days": 118.0,
+    "due_at_ms": 1817740800000,
+    "official_due_ms": 1817808136000,
+    "reps": 3,
+    "lapses": 0,
+    "elapsed_days": 3.2
+   }
+  },
+  {
+   "word_id": 15,
+   "kind": "first",
+   "rating": 3,
+   "now_ms": 1804400008000,
+   "expected": {
+    "status": "LEARNING",
+    "stability": 2.3065,
+    "difficulty": 2.118103970459016,
+    "scheduled_days": 2.0,
+    "due_at_ms": 1804521600000,
+    "official_due_ms": 1804572808000,
+    "reps": 1,
+    "lapses": 0
+   }
+  },
+  {
+   "word_id": 16,
+   "kind": "review",
+   "rating": 4,
+   "now_ms": 1801681379000,
+   "input": {
+    "status": "RELEARNING",
+    "stability": 41.8807,
+    "difficulty": 5.2034,
+    "last_review_at": 1801335779000,
+    "reps": 4,
+    "lapses": 3
+   },
+   "expected": {
+    "status": "REVIEW",
+    "stability": 59.289978592179196,
+    "difficulty": 3.5858281708568387,
+    "scheduled_days": 59.0,
+    "due_at_ms": 1806768000000,
+    "official_due_ms": 1806778979000,
+    "reps": 5,
+    "lapses": 3,
+    "elapsed_days": 4.0
+   }
+  },
+  {
+   "word_id": 17,
+   "kind": "first",
+   "rating": 1,
+   "now_ms": 1800825067000,
+   "expected": {
+    "status": "RELEARNING",
+    "stability": 0.212,
+    "difficulty": 6.4133,
+    "scheduled_days": 1.0,
+    "due_at_ms": 1800892800000,
+    "official_due_ms": 1800911467000,
+    "reps": 1,
+    "lapses": 1
+   }
+  },
+  {
+   "word_id": 18,
+   "kind": "review",
+   "rating": 2,
+   "now_ms": 1805560050000,
+   "input": {
+    "status": "LEARNING",
+    "stability": 142.7675,
+    "difficulty": 2.4066,
+    "last_review_at": 1804912050000,
+    "reps": 2,
+    "lapses": 4
+   },
+   "expected": {
+    "status": "REVIEW",
+    "stability": 154.8559415255447,
+    "difficulty": 4.944375596856839,
+    "scheduled_days": 155.0,
+    "due_at_ms": 1818950400000,
+    "official_due_ms": 1818952050000,
+    "reps": 3,
+    "lapses": 4,
+    "elapsed_days": 7.5
+   }
+  },
+  {
+   "word_id": 19,
+   "kind": "first",
+   "rating": 3,
+   "now_ms": 1817193930000,
+   "expected": {
+    "status": "LEARNING",
+    "stability": 2.3065,
+    "difficulty": 2.118103970459016,
+    "scheduled_days": 2.0,
+    "due_at_ms": 1817308800000,
+    "official_due_ms": 1817366730000,
+    "reps": 1,
+    "lapses": 0
+   }
+  },
+  {
+   "word_id": 20,
+   "kind": "review",
+   "rating": 4,
+   "now_ms": 1805582694000,
+   "input": {
+    "status": "LEARNING",
+    "stability": 22.6209,
+    "difficulty": 7.4813,
+    "last_review_at": 1804545894000,
+    "reps": 3,
+    "lapses": 1
+   },
+   "expected": {
+    "status": "REVIEW",
+    "stability": 52.044020404346675,
+    "difficulty": 6.624896200716838,
+    "scheduled_days": 52.0,
+    "due_at_ms": 1810051200000,
+    "official_due_ms": 1810075494000,
+    "reps": 4,
+    "lapses": 1,
+    "elapsed_days": 12.0
+   }
+  },
+  {
+   "word_id": 21,
+   "kind": "first",
+   "rating": 1,
+   "now_ms": 1802141365000,
+   "expected": {
+    "status": "RELEARNING",
+    "stability": 0.212,
+    "difficulty": 6.4133,
+    "scheduled_days": 1.0,
+    "due_at_ms": 1802188800000,
+    "official_due_ms": 1802227765000,
+    "reps": 1,
+    "lapses": 1
+   }
+  },
+  {
+   "word_id": 22,
+   "kind": "review",
+   "rating": 2,
+   "now_ms": 1805683351000,
+   "input": {
+    "status": "REVIEW",
+    "stability": 20.5051,
+    "difficulty": 5.1822,
+    "last_review_at": 1803955351000,
+    "reps": 3,
+    "lapses": 5
+   },
+   "expected": {
+    "status": "REVIEW",
+    "stability": 43.45932368577401,
+    "difficulty": 6.786948219816838,
+    "scheduled_days": 43.0,
+    "due_at_ms": 1809360000000,
+    "official_due_ms": 1809398551000,
+    "reps": 4,
+    "lapses": 5,
+    "elapsed_days": 20.0
+   }
+  },
+  {
+   "word_id": 23,
+   "kind": "first",
+   "rating": 3,
+   "now_ms": 1814645930000,
+   "expected": {
+    "status": "LEARNING",
+    "stability": 2.3065,
+    "difficulty": 2.118103970459016,
+    "scheduled_days": 2.0,
+    "due_at_ms": 1814803200000,
+    "official_due_ms": 1814818730000,
+    "reps": 1,
+    "lapses": 0
+   }
+  },
+  {
+   "word_id": 24,
+   "kind": "review",
+   "rating": 4,
+   "now_ms": 1804485841000,
+   "input": {
+    "status": "REVIEW",
+    "stability": 112.9411,
+    "difficulty": 4.9684,
+    "last_review_at": 1800597841000,
+    "reps": 4,
+    "lapses": 2
+   },
+   "expected": {
+    "status": "REVIEW",
+    "stability": 264.874270482194,
+    "difficulty": 3.272302121856838,
+    "scheduled_days": 265.0,
+    "due_at_ms": 1827331200000,
+    "official_due_ms": 1827381841000,
+    "reps": 5,
+    "lapses": 2,
+    "elapsed_days": 45.0
+   }
+  },
+  {
+   "word_id": 25,
+   "kind": "first",
+   "rating": 1,
+   "now_ms": 1818074708000,
+   "expected": {
+    "status": "RELEARNING",
+    "stability": 0.212,
+    "difficulty": 6.4133,
+    "scheduled_days": 1.0,
+    "due_at_ms": 1818086400000,
+    "official_due_ms": 1818161108000,
+    "reps": 1,
+    "lapses": 1
+   }
+  },
+  {
+   "word_id": 26,
+   "kind": "review",
+   "rating": 2,
+   "now_ms": 1813259076000,
+   "input": {
+    "status": "RELEARNING",
+    "stability": 146.9784,
+    "difficulty": 4.9294,
+    "last_review_at": 1804619076000,
+    "reps": 1,
+    "lapses": 5
+   },
+   "expected": {
+    "status": "REVIEW",
+    "stability": 241.44433282283333,
+    "difficulty": 6.619127799336839,
+    "scheduled_days": 241.0,
+    "due_at_ms": 1834070400000,
+    "official_due_ms": 1834081476000,
+    "reps": 2,
+    "lapses": 5,
+    "elapsed_days": 100.0
+   }
+  },
+  {
+   "word_id": 27,
+   "kind": "first",
+   "rating": 3,
+   "now_ms": 1809822251000,
+   "expected": {
+    "status": "LEARNING",
+    "stability": 2.3065,
+    "difficulty": 2.118103970459016,
+    "scheduled_days": 2.0,
+    "due_at_ms": 1809964800000,
+    "official_due_ms": 1809995051000,
+    "reps": 1,
+    "lapses": 0
+   }
+  },
+  {
+   "word_id": 28,
+   "kind": "review",
+   "rating": 4,
+   "now_ms": 1817661901000,
+   "input": {
+    "status": "RELEARNING",
+    "stability": 56.5577,
+    "difficulty": 3.7789,
+    "last_review_at": 1817661901000,
+    "reps": 8,
+    "lapses": 0
+   },
+   "expected": {
+    "status": "REVIEW",
+    "stability": 78.39162978867053,
+    "difficulty": 1.6853266525568382,
+    "scheduled_days": 78.0,
+    "due_at_ms": 1824393600000,
+    "official_due_ms": 1824401101000,
+    "reps": 9,
+    "lapses": 0,
+    "elapsed_days": 0.0
+   }
+  },
+  {
+   "word_id": 29,
+   "kind": "first",
+   "rating": 1,
+   "now_ms": 1818218681000,
+   "expected": {
+    "status": "RELEARNING",
+    "stability": 0.212,
+    "difficulty": 6.4133,
+    "scheduled_days": 1.0,
+    "due_at_ms": 1818259200000,
+    "official_due_ms": 1818305081000,
+    "reps": 1,
+    "lapses": 1
+   }
+  },
+  {
+   "word_id": 30,
+   "kind": "review",
+   "rating": 2,
+   "now_ms": 1808351433000,
+   "input": {
+    "status": "LEARNING",
+    "stability": 125.6614,
+    "difficulty": 9.3416,
+    "last_review_at": 1808329833000,
+    "reps": 8,
+    "lapses": 0
+   },
+   "expected": {
+    "status": "REVIEW",
+    "stability": 125.6614,
+    "difficulty": 9.548151767856837,
+    "scheduled_days": 126.0,
+    "due_at_ms": 1819209600000,
+    "official_due_ms": 1819237833000,
+    "reps": 9,
+    "lapses": 0,
+    "elapsed_days": 0.25
+   }
+  },
+  {
+   "word_id": 31,
+   "kind": "first",
+   "rating": 3,
+   "now_ms": 1802617029000,
+   "expected": {
+    "status": "LEARNING",
+    "stability": 2.3065,
+    "difficulty": 2.118103970459016,
+    "scheduled_days": 2.0,
+    "due_at_ms": 1802707200000,
+    "official_due_ms": 1802789829000,
+    "reps": 1,
+    "lapses": 0
+   }
+  },
+  {
+   "word_id": 32,
+   "kind": "review",
+   "rating": 4,
+   "now_ms": 1800169225000,
+   "input": {
+    "status": "LEARNING",
+    "stability": 109.7744,
+    "difficulty": 8.0409,
+    "last_review_at": 1800091465000,
+    "reps": 7,
+    "lapses": 0
+   },
+   "expected": {
+    "status": "REVIEW",
+    "stability": 145.6558767502097,
+    "difficulty": 7.3714884433568395,
+    "scheduled_days": 146.0,
+    "due_at_ms": 1812729600000,
+    "official_due_ms": 1812783625000,
+    "reps": 8,
+    "lapses": 0,
+    "elapsed_days": 0.9
+   }
+  },
+  {
+   "word_id": 33,
+   "kind": "first",
+   "rating": 1,
+   "now_ms": 1812514944000,
+   "expected": {
+    "status": "RELEARNING",
+    "stability": 0.212,
+    "difficulty": 6.4133,
+    "scheduled_days": 1.0,
+    "due_at_ms": 1812556800000,
+    "official_due_ms": 1812601344000,
+    "reps": 1,
+    "lapses": 1
+   }
+  },
+  {
+   "word_id": 34,
+   "kind": "review",
+   "rating": 2,
+   "now_ms": 1810547376000,
+   "input": {
+    "status": "REVIEW",
+    "stability": 65.0074,
+    "difficulty": 4.0328,
+    "last_review_at": 1810460976000,
+    "reps": 4,
+    "lapses": 5
+   },
+   "expected": {
+    "status": "REVIEW",
+    "stability": 66.63028751947202,
+    "difficulty": 6.023922937776839,
+    "scheduled_days": 67.0,
+    "due_at_ms": 1816272000000,
+    "official_due_ms": 1816336176000,
+    "reps": 5,
+    "lapses": 5,
+    "elapsed_days": 1.0
+   }
+  },
+  {
+   "word_id": 35,
+   "kind": "first",
+   "rating": 3,
+   "now_ms": 1814556601000,
+   "expected": {
+    "status": "LEARNING",
+    "stability": 2.3065,
+    "difficulty": 2.118103970459016,
+    "scheduled_days": 2.0,
+    "due_at_ms": 1814716800000,
+    "official_due_ms": 1814729401000,
+    "reps": 1,
+    "lapses": 0
+   }
+  },
+  {
+   "word_id": 36,
+   "kind": "review",
+   "rating": 4,
+   "now_ms": 1807324651000,
+   "input": {
+    "status": "REVIEW",
+    "stability": 85.5379,
+    "difficulty": 1.0108,
+    "last_review_at": 1807195051000,
+    "reps": 6,
+    "lapses": 2
+   },
+   "expected": {
+    "status": "REVIEW",
+    "stability": 92.47305096085867,
+    "difficulty": 1.0,
+    "scheduled_days": 92.0,
+    "due_at_ms": 1815235200000,
+    "official_due_ms": 1815273451000,
+    "reps": 7,
+    "lapses": 2,
+    "elapsed_days": 1.5
+   }
+  },
+  {
+   "word_id": 37,
+   "kind": "first",
+   "rating": 1,
+   "now_ms": 1803472528000,
+   "expected": {
+    "status": "RELEARNING",
+    "stability": 0.212,
+    "difficulty": 6.4133,
+    "scheduled_days": 1.0,
+    "due_at_ms": 1803484800000,
+    "official_due_ms": 1803558928000,
+    "reps": 1,
+    "lapses": 1
+   }
+  },
+  {
+   "word_id": 38,
+   "kind": "review",
+   "rating": 2,
+   "now_ms": 1800723124000,
+   "input": {
+    "status": "RELEARNING",
+    "stability": 126.0504,
+    "difficulty": 3.1214,
+    "last_review_at": 1800550324000,
+    "reps": 2,
+    "lapses": 4
+   },
+   "expected": {
+    "status": "REVIEW",
+    "stability": 129.3365941501905,
+    "difficulty": 5.418893146536838,
+    "scheduled_days": 129.0,
+    "due_at_ms": 1811865600000,
+    "official_due_ms": 1811868724000,
+    "reps": 3,
+    "lapses": 4,
+    "elapsed_days": 2.0
+   }
+  },
+  {
+   "word_id": 39,
+   "kind": "first",
+   "rating": 3,
+   "now_ms": 1808359293000,
+   "expected": {
+    "status": "LEARNING",
+    "stability": 2.3065,
+    "difficulty": 2.118103970459016,
+    "scheduled_days": 2.0,
+    "due_at_ms": 1808496000000,
+    "official_due_ms": 1808532093000,
+    "reps": 1,
+    "lapses": 0
+   }
+  },
+  {
+   "word_id": 40,
+   "kind": "review",
+   "rating": 4,
+   "now_ms": 1811373681000,
+   "input": {
+    "status": "RELEARNING",
+    "stability": 82.6273,
+    "difficulty": 6.5216,
+    "last_review_at": 1811097201000,
+    "reps": 3,
+    "lapses": 3
+   },
+   "expected": {
+    "status": "REVIEW",
+    "stability": 91.89499313965243,
+    "difficulty": 5.3445091827368385,
+    "scheduled_days": 92.0,
+    "due_at_ms": 1819296000000,
+    "official_due_ms": 1819322481000,
+    "reps": 4,
+    "lapses": 3,
+    "elapsed_days": 3.2
+   }
+  },
+  {
+   "word_id": 41,
+   "kind": "first",
+   "rating": 1,
+   "now_ms": 1811501469000,
+   "expected": {
+    "status": "RELEARNING",
+    "stability": 0.212,
+    "difficulty": 6.4133,
+    "scheduled_days": 1.0,
+    "due_at_ms": 1811520000000,
+    "official_due_ms": 1811587869000,
+    "reps": 1,
+    "lapses": 1
+   }
+  },
+  {
+   "word_id": 42,
+   "kind": "review",
+   "rating": 2,
+   "now_ms": 1799875936000,
+   "input": {
+    "status": "LEARNING",
+    "stability": 89.0956,
+    "difficulty": 3.8711,
+    "last_review_at": 1799530336000,
+    "reps": 1,
+    "lapses": 4
+   },
+   "expected": {
+    "status": "REVIEW",
+    "stability": 95.30686078033321,
+    "difficulty": 5.916578942556838,
+    "scheduled_days": 95.0,
+    "due_at_ms": 1808064000000,
+    "official_due_ms": 1808083936000,
+    "reps": 2,
+    "lapses": 4,
+    "elapsed_days": 4.0
+   }
+  },
+  {
+   "word_id": 43,
+   "kind": "first",
+   "rating": 3,
+   "now_ms": 1802323222000,
+   "expected": {
+    "status": "LEARNING",
+    "stability": 2.3065,
+    "difficulty": 2.118103970459016,
+    "scheduled_days": 2.0,
+    "due_at_ms": 1802448000000,
+    "official_due_ms": 1802496022000,
+    "reps": 1,
+    "lapses": 0
+   }
+  },
+  {
+   "word_id": 44,
+   "kind": "review",
+   "rating": 4,
+   "now_ms": 1799666490000,
+   "input": {
+    "status": "LEARNING",
+    "stability": 45.1413,
+    "difficulty": 5.7728,
+    "last_review_at": 1799018490000,
+    "reps": 4,
+    "lapses": 0
+   },
+   "expected": {
+    "status": "REVIEW",
+    "stability": 71.54147245852016,
+    "difficulty": 4.3454951168168385,
+    "scheduled_days": 72.0,
+    "due_at_ms": 1805817600000,
+    "official_due_ms": 1805887290000,
+    "reps": 5,
+    "lapses": 0,
+    "elapsed_days": 7.5
+   }
+  },
+  {
+   "word_id": 45,
+   "kind": "first",
+   "rating": 1,
+   "now_ms": 1802153928000,
+   "expected": {
+    "status": "RELEARNING",
+    "stability": 0.212,
+    "difficulty": 6.4133,
+    "scheduled_days": 1.0,
+    "due_at_ms": 1802188800000,
+    "official_due_ms": 1802240328000,
+    "reps": 1,
+    "lapses": 1
+   }
+  },
+  {
+   "word_id": 46,
+   "kind": "review",
+   "rating": 2,
+   "now_ms": 1799501228000,
+   "input": {
+    "status": "REVIEW",
+    "stability": 118.4603,
+    "difficulty": 3.8452,
+    "last_review_at": 1798464428000,
+    "reps": 8,
+    "lapses": 5
+   },
+   "expected": {
+    "status": "REVIEW",
+    "stability": 135.8209994248818,
+    "difficulty": 5.899385315616838,
+    "scheduled_days": 136.0,
+    "due_at_ms": 1811174400000,
+    "official_due_ms": 1811251628000,
+    "reps": 9,
+    "lapses": 5,
+    "elapsed_days": 12.0
+   }
+  },
+  {
+   "word_id": 47,
+   "kind": "first",
+   "rating": 3,
+   "now_ms": 1798089428000,
+   "expected": {
+    "status": "LEARNING",
+    "stability": 2.3065,
+    "difficulty": 2.118103970459016,
+    "scheduled_days": 2.0,
+    "due_at_ms": 1798214400000,
+    "official_due_ms": 1798262228000,
+    "reps": 1,
+    "lapses": 0
+   }
+  },
+  {
+   "word_id": 48,
+   "kind": "review",
+   "rating": 4,
+   "now_ms": 1804617907000,
+   "input": {
+    "status": "REVIEW",
+    "stability": 146.8026,
+    "difficulty": 8.604,
+    "last_review_at": 1802889907000,
+    "reps": 7,
+    "lapses": 2
+   },
+   "expected": {
+    "status": "REVIEW",
+    "stability": 175.45313297002463,
+    "difficulty": 8.122750222896835,
+    "scheduled_days": 175.0,
+    "due_at_ms": 1819728000000,
+    "official_due_ms": 1819737907000,
+    "reps": 8,
+    "lapses": 2,
+    "elapsed_days": 20.0
+   }
+  },
+  {
+   "word_id": 49,
+   "kind": "first",
+   "rating": 1,
+   "now_ms": 1816148863000,
+   "expected": {
+    "status": "RELEARNING",
+    "stability": 0.212,
+    "difficulty": 6.4133,
+    "scheduled_days": 1.0,
+    "due_at_ms": 1816185600000,
+    "official_due_ms": 1816235263000,
+    "reps": 1,
+    "lapses": 1
+   }
+  },
+  {
+   "word_id": 50,
+   "kind": "review",
+   "rating": 2,
+   "now_ms": 1814077549000,
+   "input": {
+    "status": "RELEARNING",
+    "stability": 102.8904,
+    "difficulty": 8.915,
+    "last_review_at": 1810189549000,
+    "reps": 2,
+    "lapses": 4
+   },
+   "expected": {
+    "status": "REVIEW",
+    "stability": 119.7674110338903,
+    "difficulty": 9.264954808296837,
+    "scheduled_days": 120.0,
+    "due_at_ms": 1824393600000,
+    "official_due_ms": 1824445549000,
+    "reps": 3,
+    "lapses": 4,
+    "elapsed_days": 45.0
+   }
+  },
+  {
+   "word_id": 51,
+   "kind": "first",
+   "rating": 3,
+   "now_ms": 1803081184000,
+   "expected": {
+    "status": "LEARNING",
+    "stability": 2.3065,
+    "difficulty": 2.118103970459016,
+    "scheduled_days": 2.0,
+    "due_at_ms": 1803225600000,
+    "official_due_ms": 1803253984000,
+    "reps": 1,
+    "lapses": 0
+   }
+  },
+  {
+   "word_id": 52,
+   "kind": "review",
+   "rating": 4,
+   "now_ms": 1799554026000,
+   "input": {
+    "status": "RELEARNING",
+    "stability": 122.4015,
+    "difficulty": 8.4657,
+    "last_review_at": 1790914026000,
+    "reps": 4,
+    "lapses": 1
+   },
+   "expected": {
+    "status": "REVIEW",
+    "stability": 243.61304038124075,
+    "difficulty": 7.938236807676839,
+    "scheduled_days": 244.0,
+    "due_at_ms": 1820592000000,
+    "official_due_ms": 1820635626000,
+    "reps": 5,
+    "lapses": 1,
+    "elapsed_days": 100.0
+   }
+  },
+  {
+   "word_id": 53,
+   "kind": "first",
+   "rating": 1,
+   "now_ms": 1802273179000,
+   "expected": {
+    "status": "RELEARNING",
+    "stability": 0.212,
+    "difficulty": 6.4133,
+    "scheduled_days": 1.0,
+    "due_at_ms": 1802275200000,
+    "official_due_ms": 1802359579000,
+    "reps": 1,
+    "lapses": 1
+   }
+  },
+  {
+   "word_id": 54,
+   "kind": "review",
+   "rating": 2,
+   "now_ms": 1799229030000,
+   "input": {
+    "status": "LEARNING",
+    "stability": 92.3554,
+    "difficulty": 7.7215,
+    "last_review_at": 1799229030000,
+    "reps": 7,
+    "lapses": 4
+   },
+   "expected": {
+    "status": "REVIEW",
+    "stability": 92.3554,
+    "difficulty": 8.472653891196838,
+    "scheduled_days": 92.0,
+    "due_at_ms": 1807113600000,
+    "official_due_ms": 1807177830000,
+    "reps": 8,
+    "lapses": 4,
+    "elapsed_days": 0.0
+   }
+  },
+  {
+   "word_id": 55,
+   "kind": "first",
+   "rating": 3,
+   "now_ms": 1801643019000,
+   "expected": {
+    "status": "LEARNING",
+    "stability": 2.3065,
+    "difficulty": 2.118103970459016,
+    "scheduled_days": 2.0,
+    "due_at_ms": 1801756800000,
+    "official_due_ms": 1801815819000,
+    "reps": 1,
+    "lapses": 0
+   }
+  },
+  {
+   "word_id": 56,
+   "kind": "review",
+   "rating": 4,
+   "now_ms": 1804452145000,
+   "input": {
+    "status": "LEARNING",
+    "stability": 139.0865,
+    "difficulty": 5.8662,
+    "last_review_at": 1804430545000,
+    "reps": 5,
+    "lapses": 4
+   },
+   "expected": {
+    "status": "REVIEW",
+    "stability": 181.6974102103268,
+    "difficulty": 4.470105044376838,
+    "scheduled_days": 182.0,
+    "due_at_ms": 1820160000000,
+    "official_due_ms": 1820176945000,
+    "reps": 6,
+    "lapses": 4,
+    "elapsed_days": 0.25
+   }
+  },
+  {
+   "word_id": 57,
+   "kind": "first",
+   "rating": 1,
+   "now_ms": 1808502454000,
+   "expected": {
+    "status": "RELEARNING",
+    "stability": 0.212,
+    "difficulty": 6.4133,
+    "scheduled_days": 1.0,
+    "due_at_ms": 1808582400000,
+    "official_due_ms": 1808588854000,
+    "reps": 1,
+    "lapses": 1
+   }
+  },
+  {
+   "word_id": 58,
+   "kind": "review",
+   "rating": 2,
+   "now_ms": 1801575359000,
+   "input": {
+    "status": "REVIEW",
+    "stability": 39.7124,
+    "difficulty": 8.6885,
+    "last_review_at": 1801497599000,
+    "reps": 8,
+    "lapses": 0
+   },
+   "expected": {
+    "status": "REVIEW",
+    "stability": 39.7124,
+    "difficulty": 9.114593553396837,
+    "scheduled_days": 40.0,
+    "due_at_ms": 1804953600000,
+    "official_due_ms": 1805031359000,
+    "reps": 9,
+    "lapses": 0,
+    "elapsed_days": 0.9
+   }
+  },
+  {
+   "word_id": 59,
+   "kind": "first",
+   "rating": 3,
+   "now_ms": 1811297274000,
+   "expected": {
+    "status": "LEARNING",
+    "stability": 2.3065,
+    "difficulty": 2.118103970459016,
+    "scheduled_days": 2.0,
+    "due_at_ms": 1811433600000,
+    "official_due_ms": 1811470074000,
+    "reps": 1,
+    "lapses": 0
+   }
+  },
+  {
+   "word_id": 60,
+   "kind": "review",
+   "rating": 4,
+   "now_ms": 1817357605000,
+   "input": {
+    "status": "REVIEW",
+    "stability": 147.1556,
+    "difficulty": 5.3744,
+    "last_review_at": 1817271205000,
+    "reps": 4,
+    "lapses": 4
+   },
+   "expected": {
+    "status": "REVIEW",
+    "stability": 150.73250125697768,
+    "difficulty": 3.813968402256838,
+    "scheduled_days": 151.0,
+    "due_at_ms": 1830355200000,
+    "official_due_ms": 1830404005000,
+    "reps": 5,
+    "lapses": 4,
+    "elapsed_days": 1.0
+   }
+  },
+  {
+   "word_id": 61,
+   "kind": "first",
+   "rating": 1,
+   "now_ms": 1799884673000,
+   "expected": {
+    "status": "RELEARNING",
+    "stability": 0.212,
+    "difficulty": 6.4133,
+    "scheduled_days": 1.0,
+    "due_at_ms": 1799942400000,
+    "official_due_ms": 1799971073000,
+    "reps": 1,
+    "lapses": 1
+   }
+  },
+  {
+   "word_id": 62,
+   "kind": "review",
+   "rating": 2,
+   "now_ms": 1802824703000,
+   "input": {
+    "status": "RELEARNING",
+    "stability": 116.5077,
+    "difficulty": 7.1971,
+    "last_review_at": 1802695103000,
+    "reps": 8,
+    "lapses": 0
+   },
+   "expected": {
+    "status": "REVIEW",
+    "stability": 117.31420801903587,
+    "difficulty": 8.124532734156837,
+    "scheduled_days": 117.0,
+    "due_at_ms": 1812902400000,
+    "official_due_ms": 1812933503000,
+    "reps": 9,
+    "lapses": 0,
+    "elapsed_days": 1.5
+   }
+  },
+  {
+   "word_id": 63,
+   "kind": "first",
+   "rating": 3,
+   "now_ms": 1813426635000,
+   "expected": {
+    "status": "LEARNING",
+    "stability": 2.3065,
+    "difficulty": 2.118103970459016,
+    "scheduled_days": 2.0,
+    "due_at_ms": 1813593600000,
+    "official_due_ms": 1813599435000,
+    "reps": 1,
+    "lapses": 0
+   }
+  },
+  {
+   "word_id": 64,
+   "kind": "review",
+   "rating": 4,
+   "now_ms": 1815377502000,
+   "input": {
+    "status": "RELEARNING",
+    "stability": 121.8238,
+    "difficulty": 5.2908,
+    "last_review_at": 1815204702000,
+    "reps": 2,
+    "lapses": 1
+   },
+   "expected": {
+    "status": "REVIEW",
+    "stability": 129.28002437544663,
+    "difficulty": 3.702433178016838,
+    "scheduled_days": 129.0,
+    "due_at_ms": 1826467200000,
+    "official_due_ms": 1826523102000,
+    "reps": 3,
+    "lapses": 1,
+    "elapsed_days": 2.0
+   }
+  },
+  {
+   "word_id": 65,
+   "kind": "first",
+   "rating": 1,
+   "now_ms": 1812222353000,
+   "expected": {
+    "status": "RELEARNING",
+    "stability": 0.212,
+    "difficulty": 6.4133,
+    "scheduled_days": 1.0,
+    "due_at_ms": 1812297600000,
+    "official_due_ms": 1812308753000,
+    "reps": 1,
+    "lapses": 1
+   }
+  },
+  {
+   "word_id": 66,
+   "kind": "review",
+   "rating": 2,
+   "now_ms": 1816155243000,
+   "input": {
+    "status": "LEARNING",
+    "stability": 96.8983,
+    "difficulty": 6.0691,
+    "last_review_at": 1815878763000,
+    "reps": 2,
+    "lapses": 2
+   },
+   "expected": {
+    "status": "REVIEW",
+    "stability": 100.09748514723027,
+    "difficulty": 7.375713769356839,
+    "scheduled_days": 100.0,
+    "due_at_ms": 1824739200000,
+    "official_due_ms": 1824795243000,
+    "reps": 3,
+    "lapses": 2,
+    "elapsed_days": 3.2
+   }
+  },
+  {
+   "word_id": 67,
+   "kind": "first",
+   "rating": 3,
+   "now_ms": 1818166049000,
+   "expected": {
+    "status": "LEARNING",
+    "stability": 2.3065,
+    "difficulty": 2.118103970459016,
+    "scheduled_days": 2.0,
+    "due_at_ms": 1818259200000,
+    "official_due_ms": 1818338849000,
+    "reps": 1,
+    "lapses": 0
+   }
+  },
+  {
+   "word_id": 68,
+   "kind": "review",
+   "rating": 4,
+   "now_ms": 1810305717000,
+   "input": {
+    "status": "LEARNING",
+    "stability": 129.2786,
+    "difficulty": 2.1407,
+    "last_review_at": 1809960117000,
+    "reps": 6,
+    "lapses": 1
+   },
+   "expected": {
+    "status": "REVIEW",
+    "stability": 152.02677564183873,
+    "difficulty": 1.0,
+    "scheduled_days": 152.0,
+    "due_at_ms": 1823356800000,
+    "official_due_ms": 1823438517000,
+    "reps": 7,
+    "lapses": 1,
+    "elapsed_days": 4.0
+   }
+  },
+  {
+   "word_id": 69,
+   "kind": "first",
+   "rating": 1,
+   "now_ms": 1814810901000,
+   "expected": {
+    "status": "RELEARNING",
+    "stability": 0.212,
+    "difficulty": 6.4133,
+    "scheduled_days": 1.0,
+    "due_at_ms": 1814889600000,
+    "official_due_ms": 1814897301000,
+    "reps": 1,
+    "lapses": 1
+   }
+  },
+  {
+   "word_id": 70,
+   "kind": "review",
+   "rating": 2,
+   "now_ms": 1802697717000,
+   "input": {
+    "status": "REVIEW",
+    "stability": 19.9788,
+    "difficulty": 9.8443,
+    "last_review_at": 1802049717000,
+    "reps": 3,
+    "lapses": 5
+   },
+   "expected": {
+    "status": "REVIEW",
+    "stability": 21.95608281721471,
+    "difficulty": 9.881867453676838,
+    "scheduled_days": 22.0,
+    "due_at_ms": 1804521600000,
+    "official_due_ms": 1804598517000,
+    "reps": 4,
+    "lapses": 5,
+    "elapsed_days": 7.5
+   }
+  },
+  {
+   "word_id": 71,
+   "kind": "first",
+   "rating": 3,
+   "now_ms": 1809508008000,
+   "expected": {
+    "status": "LEARNING",
+    "stability": 2.3065,
+    "difficulty": 2.118103970459016,
+    "scheduled_days": 2.0,
+    "due_at_ms": 1809619200000,
+    "official_due_ms": 1809680808000,
+    "reps": 1,
+    "lapses": 0
+   }
+  },
+  {
+   "word_id": 72,
+   "kind": "review",
+   "rating": 4,
+   "now_ms": 1810200343000,
+   "input": {
+    "status": "REVIEW",
+    "stability": 120.1282,
+    "difficulty": 7.119,
+    "last_review_at": 1809163543000,
+    "reps": 5,
+    "lapses": 1
+   },
+   "expected": {
+    "status": "REVIEW",
+    "stability": 149.40601112859224,
+    "difficulty": 6.141532423896838,
+    "scheduled_days": 149.0,
+    "due_at_ms": 1823011200000,
+    "official_due_ms": 1823073943000,
+    "reps": 6,
+    "lapses": 1,
+    "elapsed_days": 12.0
+   }
+  },
+  {
+   "word_id": 73,
+   "kind": "first",
+   "rating": 1,
+   "now_ms": 1816448879000,
+   "expected": {
+    "status": "RELEARNING",
+    "stability": 0.212,
+    "difficulty": 6.4133,
+    "scheduled_days": 1.0,
+    "due_at_ms": 1816531200000,
+    "official_due_ms": 1816535279000,
+    "reps": 1,
+    "lapses": 1
+   }
+  },
+  {
+   "word_id": 74,
+   "kind": "review",
+   "rating": 2,
+   "now_ms": 1815463716000,
+   "input": {
+    "status": "RELEARNING",
+    "stability": 76.9825,
+    "difficulty": 6.6344,
+    "last_review_at": 1813735716000,
+    "reps": 8,
+    "lapses": 1
+   },
+   "expected": {
+    "status": "REVIEW",
+    "stability": 94.6676590148108,
+    "difficulty": 7.750986252336839,
+    "scheduled_days": 95.0,
+    "due_at_ms": 1823616000000,
+    "official_due_ms": 1823671716000,
+    "reps": 9,
+    "lapses": 1,
+    "elapsed_days": 20.0
+   }
+  },
+  {
+   "word_id": 75,
+   "kind": "first",
+   "rating": 3,
+   "now_ms": 1804464041000,
+   "expected": {
+    "status": "LEARNING",
+    "stability": 2.3065,
+    "difficulty": 2.118103970459016,
+    "scheduled_days": 2.0,
+    "due_at_ms": 1804608000000,
+    "official_due_ms": 1804636841000,
+    "reps": 1,
+    "lapses": 0
+   }
+  },
+  {
+   "word_id": 76,
+   "kind": "review",
+   "rating": 4,
+   "now_ms": 1808873426000,
+   "input": {
+    "status": "RELEARNING",
+    "stability": 6.9597,
+    "difficulty": 8.7849,
+    "last_review_at": 1804985426000,
+    "reps": 4,
+    "lapses": 3
+   },
+   "expected": {
+    "status": "REVIEW",
+    "stability": 38.82054474802118,
+    "difficulty": 8.364098572956838,
+    "scheduled_days": 39.0,
+    "due_at_ms": 1812211200000,
+    "official_due_ms": 1812243026000,
+    "reps": 5,
+    "lapses": 3,
+    "elapsed_days": 45.0
+   }
+  },
+  {
+   "word_id": 77,
+   "kind": "first",
+   "rating": 1,
+   "now_ms": 1805483695000,
+   "expected": {
+    "status": "RELEARNING",
+    "stability": 0.212,
+    "difficulty": 6.4133,
+    "scheduled_days": 1.0,
+    "due_at_ms": 1805558400000,
+    "official_due_ms": 1805570095000,
+    "reps": 1,
+    "lapses": 1
+   }
+  },
+  {
+   "word_id": 78,
+   "kind": "review",
+   "rating": 2,
+   "now_ms": 1802622656000,
+   "input": {
+    "status": "LEARNING",
+    "stability": 43.43,
+    "difficulty": 4.422,
+    "last_review_at": 1793982656000,
+    "reps": 8,
+    "lapses": 2
+   },
+   "expected": {
+    "status": "REVIEW",
+    "stability": 127.88775862349767,
+    "difficulty": 6.282292034496838,
+    "scheduled_days": 128.0,
+    "due_at_ms": 1813680000000,
+    "official_due_ms": 1813681856000,
+    "reps": 9,
+    "lapses": 2,
+    "elapsed_days": 100.0
+   }
+  },
+  {
+   "word_id": 79,
+   "kind": "first",
+   "rating": 3,
+   "now_ms": 1808740138000,
+   "expected": {
+    "status": "LEARNING",
+    "stability": 2.3065,
+    "difficulty": 2.118103970459016,
+    "scheduled_days": 2.0,
+    "due_at_ms": 1808841600000,
+    "official_due_ms": 1808912938000,
+    "reps": 1,
+    "lapses": 0
+   }
+  },
+  {
+   "word_id": 80,
+   "kind": "review",
+   "rating": 4,
+   "now_ms": 1807423112000,
+   "input": {
+    "status": "LEARNING",
+    "stability": 35.5429,
+    "difficulty": 7.4196,
+    "last_review_at": 1807423112000,
+    "reps": 2,
+    "lapses": 5
+   },
+   "expected": {
+    "status": "REVIEW",
+    "stability": 50.793159912092044,
+    "difficulty": 6.542578935936839,
+    "scheduled_days": 51.0,
+    "due_at_ms": 1811779200000,
+    "official_due_ms": 1811829512000,
+    "reps": 3,
+    "lapses": 5,
+    "elapsed_days": 0.0
+   }
+  },
+  {
+   "word_id": 81,
+   "kind": "first",
+   "rating": 1,
+   "now_ms": 1817107815000,
+   "expected": {
+    "status": "RELEARNING",
+    "stability": 0.212,
+    "difficulty": 6.4133,
+    "scheduled_days": 1.0,
+    "due_at_ms": 1817136000000,
+    "official_due_ms": 1817194215000,
+    "reps": 1,
+    "lapses": 1
+   }
+  },
+  {
+   "word_id": 82,
+   "kind": "review",
+   "rating": 2,
+   "now_ms": 1807882676000,
+   "input": {
+    "status": "REVIEW",
+    "stability": 74.0104,
+    "difficulty": 9.6307,
+    "last_review_at": 1807861076000,
+    "reps": 2,
+    "lapses": 3
+   },
+   "expected": {
+    "status": "REVIEW",
+    "stability": 74.0104,
+    "difficulty": 9.740069819916837,
+    "scheduled_days": 74.0,
+    "due_at_ms": 1814198400000,
+    "official_due_ms": 1814276276000,
+    "reps": 3,
+    "lapses": 3,
+    "elapsed_days": 0.25
+   }
+  },
+  {
+   "word_id": 83,
+   "kind": "first",
+   "rating": 3,
+   "now_ms": 1800012387000,
+   "expected": {
+    "status": "LEARNING",
+    "stability": 2.3065,
+    "difficulty": 2.118103970459016,
+    "scheduled_days": 2.0,
+    "due_at_ms": 1800115200000,
+    "official_due_ms": 1800185187000,
+    "reps": 1,
+    "lapses": 0
+   }
+  },
+  {
+   "word_id": 84,
+   "kind": "review",
+   "rating": 4,
+   "now_ms": 1801157044000,
+   "input": {
+    "status": "REVIEW",
+    "stability": 126.6485,
+    "difficulty": 4.8692,
+    "last_review_at": 1801079284000,
+    "reps": 3,
+    "lapses": 0
+   },
+   "expected": {
+    "status": "REVIEW",
+    "stability": 166.47187740188286,
+    "difficulty": 3.1399541045768387,
+    "scheduled_days": 166.0,
+    "due_at_ms": 1815494400000,
+    "official_due_ms": 1815499444000,
+    "reps": 4,
+    "lapses": 0,
+    "elapsed_days": 0.9
+   }
+  },
+  {
+   "word_id": 85,
+   "kind": "first",
+   "rating": 1,
+   "now_ms": 1799265749000,
+   "expected": {
+    "status": "RELEARNING",
+    "stability": 0.212,
+    "difficulty": 6.4133,
+    "scheduled_days": 1.0,
+    "due_at_ms": 1799337600000,
+    "official_due_ms": 1799352149000,
+    "reps": 1,
+    "lapses": 1
+   }
+  },
+  {
+   "word_id": 86,
+   "kind": "review",
+   "rating": 2,
+   "now_ms": 1814133664000,
+   "input": {
+    "status": "RELEARNING",
+    "stability": 93.3401,
+    "difficulty": 4.8893,
+    "last_review_at": 1814047264000,
+    "reps": 1,
+    "lapses": 1
+   },
+   "expected": {
+    "status": "REVIEW",
+    "stability": 94.68336562169632,
+    "difficulty": 6.592507550676839,
+    "scheduled_days": 95.0,
+    "due_at_ms": 1822320000000,
+    "official_due_ms": 1822341664000,
+    "reps": 2,
+    "lapses": 1,
+    "elapsed_days": 1.0
+   }
+  },
+  {
+   "word_id": 87,
+   "kind": "first",
+   "rating": 3,
+   "now_ms": 1816134829000,
+   "expected": {
+    "status": "LEARNING",
+    "stability": 2.3065,
+    "difficulty": 2.118103970459016,
+    "scheduled_days": 2.0,
+    "due_at_ms": 1816272000000,
+    "official_due_ms": 1816307629000,
+    "reps": 1,
+    "lapses": 0
+   }
+  },
+  {
+   "word_id": 88,
+   "kind": "review",
+   "rating": 4,
+   "now_ms": 1801278563000,
+   "input": {
+    "status": "RELEARNING",
+    "stability": 77.42,
+    "difficulty": 4.2924,
+    "last_review_at": 1801148963000,
+    "reps": 6,
+    "lapses": 2
+   },
+   "expected": {
+    "status": "REVIEW",
+    "stability": 82.15195427368738,
+    "difficulty": 2.3704144234568383,
+    "scheduled_days": 82.0,
+    "due_at_ms": 1808323200000,
+    "official_due_ms": 1808363363000,
+    "reps": 7,
+    "lapses": 2,
+    "elapsed_days": 1.5
+   }
+  },
+  {
+   "word_id": 89,
+   "kind": "first",
+   "rating": 1,
+   "now_ms": 1800306809000,
+   "expected": {
+    "status": "RELEARNING",
+    "stability": 0.212,
+    "difficulty": 6.4133,
+    "scheduled_days": 1.0,
+    "due_at_ms": 1800374400000,
+    "official_due_ms": 1800393209000,
+    "reps": 1,
+    "lapses": 1
+   }
+  },
+  {
+   "word_id": 90,
+   "kind": "review",
+   "rating": 2,
+   "now_ms": 1811286340000,
+   "input": {
+    "status": "LEARNING",
+    "stability": 118.5356,
+    "difficulty": 5.1539,
+    "last_review_at": 1811113540000,
+    "reps": 5,
+    "lapses": 5
+   },
+   "expected": {
+    "status": "REVIEW",
+    "stability": 120.99789385111472,
+    "difficulty": 6.768161361036839,
+    "scheduled_days": 121.0,
+    "due_at_ms": 1821715200000,
+    "official_due_ms": 1821740740000,
+    "reps": 6,
+    "lapses": 5,
+    "elapsed_days": 2.0
+   }
+  },
+  {
+   "word_id": 91,
+   "kind": "first",
+   "rating": 3,
+   "now_ms": 1800371789000,
+   "expected": {
+    "status": "LEARNING",
+    "stability": 2.3065,
+    "difficulty": 2.118103970459016,
+    "scheduled_days": 2.0,
+    "due_at_ms": 1800460800000,
+    "official_due_ms": 1800544589000,
+    "reps": 1,
+    "lapses": 0
+   }
+  },
+  {
+   "word_id": 92,
+   "kind": "review",
+   "rating": 4,
+   "now_ms": 1816690340000,
+   "input": {
+    "status": "LEARNING",
+    "stability": 73.1141,
+    "difficulty": 5.1753,
+    "last_review_at": 1816413860000,
+    "reps": 1,
+    "lapses": 3
+   },
+   "expected": {
+    "status": "REVIEW",
+    "stability": 85.38754958902095,
+    "difficulty": 3.548338460316838,
+    "scheduled_days": 85.0,
+    "due_at_ms": 1823961600000,
+    "official_due_ms": 1824034340000,
+    "reps": 2,
+    "lapses": 3,
+    "elapsed_days": 3.2
+   }
+  },
+  {
+   "word_id": 93,
+   "kind": "first",
+   "rating": 1,
+   "now_ms": 1812553488000,
+   "expected": {
+    "status": "RELEARNING",
+    "stability": 0.212,
+    "difficulty": 6.4133,
+    "scheduled_days": 1.0,
+    "due_at_ms": 1812556800000,
+    "official_due_ms": 1812639888000,
+    "reps": 1,
+    "lapses": 1
+   }
+  },
+  {
+   "word_id": 94,
+   "kind": "review",
+   "rating": 2,
+   "now_ms": 1799315027000,
+   "input": {
+    "status": "REVIEW",
+    "stability": 54.2292,
+    "difficulty": 8.9244,
+    "last_review_at": 1798969427000,
+    "reps": 2,
+    "lapses": 2
+   },
+   "expected": {
+    "status": "REVIEW",
+    "stability": 56.16640187022287,
+    "difficulty": 9.271194966336838,
+    "scheduled_days": 56.0,
+    "due_at_ms": 1804089600000,
+    "official_due_ms": 1804153427000,
+    "reps": 3,
+    "lapses": 2,
+    "elapsed_days": 4.0
+   }
+  },
+  {
+   "word_id": 95,
+   "kind": "first",
+   "rating": 3,
+   "now_ms": 1813988744000,
+   "expected": {
+    "status": "LEARNING",
+    "stability": 2.3065,
+    "difficulty": 2.118103970459016,
+    "scheduled_days": 2.0,
+    "due_at_ms": 1814112000000,
+    "official_due_ms": 1814161544000,
+    "reps": 1,
+    "lapses": 0
+   }
+  },
+  {
+   "word_id": 96,
+   "kind": "review",
+   "rating": 4,
+   "now_ms": 1800902841000,
+   "input": {
+    "status": "REVIEW",
+    "stability": 93.2851,
+    "difficulty": 1.3999,
+    "last_review_at": 1800254841000,
+    "reps": 6,
+    "lapses": 3
+   },
+   "expected": {
+    "status": "REVIEW",
+    "stability": 137.86961240613942,
+    "difficulty": 1.0,
+    "scheduled_days": 138.0,
+    "due_at_ms": 1812816000000,
+    "official_due_ms": 1812826041000,
+    "reps": 7,
+    "lapses": 3,
+    "elapsed_days": 7.5
+   }
+  },
+  {
+   "word_id": 97,
+   "kind": "first",
+   "rating": 1,
+   "now_ms": 1816909597000,
+   "expected": {
+    "status": "RELEARNING",
+    "stability": 0.212,
+    "difficulty": 6.4133,
+    "scheduled_days": 1.0,
+    "due_at_ms": 1816963200000,
+    "official_due_ms": 1816995997000,
+    "reps": 1,
+    "lapses": 1
+   }
+  },
+  {
+   "word_id": 98,
+   "kind": "review",
+   "rating": 2,
+   "now_ms": 1799009499000,
+   "input": {
+    "status": "RELEARNING",
+    "stability": 34.7765,
+    "difficulty": 2.7876,
+    "last_review_at": 1797972699000,
+    "reps": 5,
+    "lapses": 2
+   },
+   "expected": {
+    "status": "REVIEW",
+    "stability": 56.78484885189223,
+    "difficulty": 5.1973011514568395,
+    "scheduled_days": 57.0,
+    "due_at_ms": 1803916800000,
+    "official_due_ms": 1803934299000,
+    "reps": 6,
+    "lapses": 2,
+    "elapsed_days": 12.0
+   }
+  },
+  {
+   "word_id": 99,
+   "kind": "first",
+   "rating": 3,
+   "now_ms": 1798936326000,
+   "expected": {
+    "status": "LEARNING",
+    "stability": 2.3065,
+    "difficulty": 2.118103970459016,
+    "scheduled_days": 2.0,
+    "due_at_ms": 1799078400000,
+    "official_due_ms": 1799109126000,
+    "reps": 1,
+    "lapses": 0
+   }
+  },
+  {
+   "word_id": 100,
+   "kind": "review",
+   "rating": 4,
+   "now_ms": 1810922184000,
+   "input": {
+    "status": "RELEARNING",
+    "stability": 103.9628,
+    "difficulty": 1.4077,
+    "last_review_at": 1809194184000,
+    "reps": 5,
+    "lapses": 4
+   },
+   "expected": {
+    "status": "REVIEW",
+    "stability": 222.44179186669695,
+    "difficulty": 1.0,
+    "scheduled_days": 222.0,
+    "due_at_ms": 1830096000000,
+    "official_due_ms": 1830102984000,
+    "reps": 6,
+    "lapses": 4,
+    "elapsed_days": 20.0
+   }
+  },
+  {
+   "word_id": 101,
+   "kind": "first",
+   "rating": 1,
+   "now_ms": 1813208299000,
+   "expected": {
+    "status": "RELEARNING",
+    "stability": 0.212,
+    "difficulty": 6.4133,
+    "scheduled_days": 1.0,
+    "due_at_ms": 1813248000000,
+    "official_due_ms": 1813294699000,
+    "reps": 1,
+    "lapses": 1
+   }
+  },
+  {
+   "word_id": 102,
+   "kind": "review",
+   "rating": 2,
+   "now_ms": 1801914134000,
+   "input": {
+    "status": "LEARNING",
+    "stability": 31.3626,
+    "difficulty": 6.939,
+    "last_review_at": 1798026134000,
+    "reps": 3,
+    "lapses": 1
+   },
+   "expected": {
+    "status": "REVIEW",
+    "stability": 61.12019899782273,
+    "difficulty": 7.953193926696838,
+    "scheduled_days": 61.0,
+    "due_at_ms": 1807113600000,
+    "official_due_ms": 1807184534000,
+    "reps": 4,
+    "lapses": 1,
+    "elapsed_days": 45.0
+   }
+  },
+  {
+   "word_id": 103,
+   "kind": "first",
+   "rating": 3,
+   "now_ms": 1802546811000,
+   "expected": {
+    "status": "LEARNING",
+    "stability": 2.3065,
+    "difficulty": 2.118103970459016,
+    "scheduled_days": 2.0,
+    "due_at_ms": 1802707200000,
+    "official_due_ms": 1802719611000,
+    "reps": 1,
+    "lapses": 0
+   }
+  },
+  {
+   "word_id": 104,
+   "kind": "review",
+   "rating": 4,
+   "now_ms": 1799282590000,
+   "input": {
+    "status": "LEARNING",
+    "stability": 137.4112,
+    "difficulty": 5.7129,
+    "last_review_at": 1790642590000,
+    "reps": 4,
+    "lapses": 2
+   },
+   "expected": {
+    "status": "REVIEW",
+    "stability": 392.54672141046495,
+    "difficulty": 4.265579328156839,
+    "scheduled_days": 393.0,
+    "due_at_ms": 1833206400000,
+    "official_due_ms": 1833237790000,
+    "reps": 5,
+    "lapses": 2,
+    "elapsed_days": 100.0
+   }
+  },
+  {
+   "word_id": 105,
+   "kind": "first",
+   "rating": 1,
+   "now_ms": 1808330926000,
+   "expected": {
+    "status": "RELEARNING",
+    "stability": 0.212,
+    "difficulty": 6.4133,
+    "scheduled_days": 1.0,
+    "due_at_ms": 1808409600000,
+    "official_due_ms": 1808417326000,
+    "reps": 1,
+    "lapses": 1
+   }
+  },
+  {
+   "word_id": 106,
+   "kind": "review",
+   "rating": 2,
+   "now_ms": 1807307291000,
+   "input": {
+    "status": "REVIEW",
+    "stability": 76.3998,
+    "difficulty": 5.0504,
+    "last_review_at": 1807307291000,
+    "reps": 3,
+    "lapses": 4
+   },
+   "expected": {
+    "status": "REVIEW",
+    "stability": 76.3998,
+    "difficulty": 6.699453237936838,
+    "scheduled_days": 76.0,
+    "due_at_ms": 1813852800000,
+    "official_due_ms": 1813873691000,
+    "reps": 4,
+    "lapses": 4,
+    "elapsed_days": 0.0
+   }
+  },
+  {
+   "word_id": 107,
+   "kind": "first",
+   "rating": 3,
+   "now_ms": 1816445895000,
+   "expected": {
+    "status": "LEARNING",
+    "stability": 2.3065,
+    "difficulty": 2.118103970459016,
+    "scheduled_days": 2.0,
+    "due_at_ms": 1816617600000,
+    "official_due_ms": 1816618695000,
+    "reps": 1,
+    "lapses": 0
+   }
+  },
+  {
+   "word_id": 108,
+   "kind": "review",
+   "rating": 4,
+   "now_ms": 1808646111000,
+   "input": {
+    "status": "REVIEW",
+    "stability": 53.9606,
+    "difficulty": 8.7117,
+    "last_review_at": 1808624511000,
+    "reps": 4,
+    "lapses": 5
+   },
+   "expected": {
+    "status": "REVIEW",
+    "stability": 75.02362226764131,
+    "difficulty": 8.266438544076838,
+    "scheduled_days": 75.0,
+    "due_at_ms": 1815062400000,
+    "official_due_ms": 1815126111000,
+    "reps": 5,
+    "lapses": 5,
+    "elapsed_days": 0.25
+   }
+  },
+  {
+   "word_id": 109,
+   "kind": "first",
+   "rating": 1,
+   "now_ms": 1812319761000,
+   "expected": {
+    "status": "RELEARNING",
+    "stability": 0.212,
+    "difficulty": 6.4133,
+    "scheduled_days": 1.0,
+    "due_at_ms": 1812384000000,
+    "official_due_ms": 1812406161000,
+    "reps": 1,
+    "lapses": 1
+   }
+  },
+  {
+   "word_id": 110,
+   "kind": "review",
+   "rating": 2,
+   "now_ms": 1815140372000,
+   "input": {
+    "status": "RELEARNING",
+    "stability": 65.0983,
+    "difficulty": 6.7368,
+    "last_review_at": 1815062612000,
+    "reps": 1,
+    "lapses": 0
+   },
+   "expected": {
+    "status": "REVIEW",
+    "stability": 65.0983,
+    "difficulty": 7.818964144176838,
+    "scheduled_days": 65.0,
+    "due_at_ms": 1820678400000,
+    "official_due_ms": 1820756372000,
+    "reps": 2,
+    "lapses": 0,
+    "elapsed_days": 0.9
+   }
+  },
+  {
+   "word_id": 111,
+   "kind": "first",
+   "rating": 3,
+   "now_ms": 1806338287000,
+   "expected": {
+    "status": "LEARNING",
+    "stability": 2.3065,
+    "difficulty": 2.118103970459016,
+    "scheduled_days": 2.0,
+    "due_at_ms": 1806508800000,
+    "official_due_ms": 1806511087000,
+    "reps": 1,
+    "lapses": 0
+   }
+  },
+  {
+   "word_id": 112,
+   "kind": "review",
+   "rating": 4,
+   "now_ms": 1818221137000,
+   "input": {
+    "status": "RELEARNING",
+    "stability": 40.1955,
+    "difficulty": 6.0072,
+    "last_review_at": 1818134737000,
+    "reps": 2,
+    "lapses": 1
+   },
+   "expected": {
+    "status": "REVIEW",
+    "stability": 44.1008281151031,
+    "difficulty": 4.658220673776839,
+    "scheduled_days": 44.0,
+    "due_at_ms": 1821974400000,
+    "official_due_ms": 1822022737000,
+    "reps": 3,
+    "lapses": 1,
+    "elapsed_days": 1.0
+   }
+  },
+  {
+   "word_id": 113,
+   "kind": "first",
+   "rating": 1,
+   "now_ms": 1803648834000,
+   "expected": {
+    "status": "RELEARNING",
+    "stability": 0.212,
+    "difficulty": 6.4133,
+    "scheduled_days": 1.0,
+    "due_at_ms": 1803657600000,
+    "official_due_ms": 1803735234000,
+    "reps": 1,
+    "lapses": 1
+   }
+  },
+  {
+   "word_id": 114,
+   "kind": "review",
+   "rating": 2,
+   "now_ms": 1814836525000,
+   "input": {
+    "status": "LEARNING",
+    "stability": 67.6643,
+    "difficulty": 6.6568,
+    "last_review_at": 1814706925000,
+    "reps": 5,
+    "lapses": 1
+   },
+   "expected": {
+    "status": "REVIEW",
+    "stability": 68.66954678949325,
+    "difficulty": 7.765856416176838,
+    "scheduled_days": 69.0,
+    "due_at_ms": 1820764800000,
+    "official_due_ms": 1820798125000,
+    "reps": 6,
+    "lapses": 1,
+    "elapsed_days": 1.5
+   }
+  },
+  {
+   "word_id": 115,
+   "kind": "first",
+   "rating": 3,
+   "now_ms": 1812556619000,
+   "expected": {
+    "status": "LEARNING",
+    "stability": 2.3065,
+    "difficulty": 2.118103970459016,
+    "scheduled_days": 2.0,
+    "due_at_ms": 1812643200000,
+    "official_due_ms": 1812729419000,
+    "reps": 1,
+    "lapses": 0
+   }
+  },
+  {
+   "word_id": 116,
+   "kind": "review",
+   "rating": 4,
+   "now_ms": 1808665853000,
+   "input": {
+    "status": "LEARNING",
+    "stability": 19.1221,
+    "difficulty": 9.6385,
+    "last_review_at": 1808493053000,
+    "reps": 4,
+    "lapses": 5
+   },
+   "expected": {
+    "status": "REVIEW",
+    "stability": 21.442021543200767,
+    "difficulty": 9.50293191519684,
+    "scheduled_days": 21.0,
+    "due_at_ms": 1810396800000,
+    "official_due_ms": 1810480253000,
+    "reps": 5,
+    "lapses": 5,
+    "elapsed_days": 2.0
+   }
+  },
+  {
+   "word_id": 117,
+   "kind": "first",
+   "rating": 1,
+   "now_ms": 1811375397000,
+   "expected": {
+    "status": "RELEARNING",
+    "stability": 0.212,
+    "difficulty": 6.4133,
+    "scheduled_days": 1.0,
+    "due_at_ms": 1811433600000,
+    "official_due_ms": 1811461797000,
+    "reps": 1,
+    "lapses": 1
+   }
+  },
+  {
+   "word_id": 118,
+   "kind": "review",
+   "rating": 2,
+   "now_ms": 1818021548000,
+   "input": {
+    "status": "REVIEW",
+    "stability": 100.5867,
+    "difficulty": 3.997,
+    "last_review_at": 1817745068000,
+    "reps": 5,
+    "lapses": 0
+   },
+   "expected": {
+    "status": "REVIEW",
+    "stability": 105.1046104899629,
+    "difficulty": 6.000157229496838,
+    "scheduled_days": 105.0,
+    "due_at_ms": 1827072000000,
+    "official_due_ms": 1827093548000,
+    "reps": 6,
+    "lapses": 0,
+    "elapsed_days": 3.2
+   }
+  },
+  {
+   "word_id": 119,
+   "kind": "first",
+   "rating": 3,
+   "now_ms": 1808252508000,
+   "expected": {
+    "status": "LEARNING",
+    "stability": 2.3065,
+    "difficulty": 2.118103970459016,
+    "scheduled_days": 2.0,
+    "due_at_ms": 1808409600000,
+    "official_due_ms": 1808425308000,
+    "reps": 1,
+    "lapses": 0
+   }
+  },
+  {
+   "word_id": 120,
+   "kind": "review",
+   "rating": 4,
+   "now_ms": 1798547320000,
+   "input": {
+    "status": "REVIEW",
+    "stability": 119.7498,
+    "difficulty": 7.3793,
+    "last_review_at": 1798201720000,
+    "reps": 3,
+    "lapses": 2
+   },
+   "expected": {
+    "status": "REVIEW",
+    "stability": 129.15466487208113,
+    "difficulty": 6.488812553916838,
+    "scheduled_days": 129.0,
+    "due_at_ms": 1809619200000,
+    "official_due_ms": 1809692920000,
+    "reps": 4,
+    "lapses": 2,
+    "elapsed_days": 4.0
+   }
+  },
+  {
+   "word_id": 121,
+   "kind": "first",
+   "rating": 1,
+   "now_ms": 1808046726000,
+   "expected": {
+    "status": "RELEARNING",
+    "stability": 0.212,
+    "difficulty": 6.4133,
+    "scheduled_days": 1.0,
+    "due_at_ms": 1808064000000,
+    "official_due_ms": 1808133126000,
+    "reps": 1,
+    "lapses": 1
+   }
+  },
+  {
+   "word_id": 122,
+   "kind": "review",
+   "rating": 2,
+   "now_ms": 1799017522000,
+   "input": {
+    "status": "RELEARNING",
+    "stability": 117.6815,
+    "difficulty": 9.4189,
+    "last_review_at": 1798369522000,
+    "reps": 7,
+    "lapses": 4
+   },
+   "expected": {
+    "status": "REVIEW",
+    "stability": 119.96682099002608,
+    "difficulty": 9.599467110036839,
+    "scheduled_days": 120.0,
+    "due_at_ms": 1809360000000,
+    "official_due_ms": 1809385522000,
+    "reps": 8,
+    "lapses": 4,
+    "elapsed_days": 7.5
+   }
+  },
+  {
+   "word_id": 123,
+   "kind": "first",
+   "rating": 3,
+   "now_ms": 1801820870000,
+   "expected": {
+    "status": "LEARNING",
+    "stability": 2.3065,
+    "difficulty": 2.118103970459016,
+    "scheduled_days": 2.0,
+    "due_at_ms": 1801929600000,
+    "official_due_ms": 1801993670000,
+    "reps": 1,
+    "lapses": 0
+   }
+  },
+  {
+   "word_id": 124,
+   "kind": "review",
+   "rating": 4,
+   "now_ms": 1803288210000,
+   "input": {
+    "status": "RELEARNING",
+    "stability": 98.336,
+    "difficulty": 9.8551,
+    "last_review_at": 1802251410000,
+    "reps": 5,
+    "lapses": 3
+   },
+   "expected": {
+    "status": "REVIEW",
+    "stability": 107.17458740678721,
+    "difficulty": 9.791909541636837,
+    "scheduled_days": 107.0,
+    "due_at_ms": 1812470400000,
+    "official_due_ms": 1812533010000,
+    "reps": 6,
+    "lapses": 3,
+    "elapsed_days": 12.0
+   }
+  },
+  {
+   "word_id": 125,
+   "kind": "first",
+   "rating": 1,
+   "now_ms": 1808888124000,
+   "expected": {
+    "status": "RELEARNING",
+    "stability": 0.212,
+    "difficulty": 6.4133,
+    "scheduled_days": 1.0,
+    "due_at_ms": 1808928000000,
+    "official_due_ms": 1808974524000,
+    "reps": 1,
+    "lapses": 1
+   }
+  },
+  {
+   "word_id": 126,
+   "kind": "review",
+   "rating": 2,
+   "now_ms": 1804074099000,
+   "input": {
+    "status": "LEARNING",
+    "stability": 102.1576,
+    "difficulty": 2.6703,
+    "last_review_at": 1802346099000,
+    "reps": 3,
+    "lapses": 0
+   },
+   "expected": {
+    "status": "REVIEW",
+    "stability": 135.24160703277875,
+    "difficulty": 5.119431945276839,
+    "scheduled_days": 135.0,
+    "due_at_ms": 1815667200000,
+    "official_due_ms": 1815738099000,
+    "reps": 4,
+    "lapses": 0,
+    "elapsed_days": 20.0
+   }
+  },
+  {
+   "word_id": 127,
+   "kind": "first",
+   "rating": 3,
+   "now_ms": 1814122455000,
+   "expected": {
+    "status": "LEARNING",
+    "stability": 2.3065,
+    "difficulty": 2.118103970459016,
+    "scheduled_days": 2.0,
+    "due_at_ms": 1814284800000,
+    "official_due_ms": 1814295255000,
+    "reps": 1,
+    "lapses": 0
+   }
+  },
+  {
+   "word_id": 128,
+   "kind": "review",
+   "rating": 4,
+   "now_ms": 1801544508000,
+   "input": {
+    "status": "LEARNING",
+    "stability": 122.354,
+    "difficulty": 9.159,
+    "last_review_at": 1797656508000,
+    "reps": 8,
+    "lapses": 0
+   },
+   "expected": {
+    "status": "REVIEW",
+    "stability": 168.6608181604673,
+    "difficulty": 8.863205359896838,
+    "scheduled_days": 169.0,
+    "due_at_ms": 1816099200000,
+    "official_due_ms": 1816146108000,
+    "reps": 9,
+    "lapses": 0,
+    "elapsed_days": 45.0
+   }
+  },
+  {
+   "word_id": 129,
+   "kind": "first",
+   "rating": 1,
+   "now_ms": 1815171187000,
+   "expected": {
+    "status": "RELEARNING",
+    "stability": 0.212,
+    "difficulty": 6.4133,
+    "scheduled_days": 1.0,
+    "due_at_ms": 1815235200000,
+    "official_due_ms": 1815257587000,
+    "reps": 1,
+    "lapses": 1
+   }
+  },
+  {
+   "word_id": 130,
+   "kind": "review",
+   "rating": 2,
+   "now_ms": 1805000024000,
+   "input": {
+    "status": "REVIEW",
+    "stability": 2.0504,
+    "difficulty": 1.7236,
+    "last_review_at": 1796360024000,
+    "reps": 3,
+    "lapses": 0
+   },
+   "expected": {
+    "status": "REVIEW",
+    "stability": 30.5479842408599,
+    "difficulty": 4.490968369056839,
+    "scheduled_days": 31.0,
+    "due_at_ms": 1807632000000,
+    "official_due_ms": 1807678424000,
+    "reps": 4,
+    "lapses": 0,
+    "elapsed_days": 100.0
+   }
+  },
+  {
+   "word_id": 131,
+   "kind": "first",
+   "rating": 3,
+   "now_ms": 1801883679000,
+   "expected": {
+    "status": "LEARNING",
+    "stability": 2.3065,
+    "difficulty": 2.118103970459016,
+    "scheduled_days": 2.0,
+    "due_at_ms": 1802016000000,
+    "official_due_ms": 1802056479000,
+    "reps": 1,
+    "lapses": 0
+   }
+  },
+  {
+   "word_id": 132,
+   "kind": "review",
+   "rating": 4,
+   "now_ms": 1811925305000,
+   "input": {
+    "status": "REVIEW",
+    "stability": 112.983,
+    "difficulty": 8.4659,
+    "last_review_at": 1811925305000,
+    "reps": 4,
+    "lapses": 0
+   },
+   "expected": {
+    "status": "REVIEW",
+    "stability": 149.62933655851046,
+    "difficulty": 7.9385036383568375,
+    "scheduled_days": 150.0,
+    "due_at_ms": 1824825600000,
+    "official_due_ms": 1824885305000,
+    "reps": 5,
+    "lapses": 0,
+    "elapsed_days": 0.0
+   }
+  },
+  {
+   "word_id": 133,
+   "kind": "first",
+   "rating": 1,
+   "now_ms": 1800328168000,
+   "expected": {
+    "status": "RELEARNING",
+    "stability": 0.212,
+    "difficulty": 6.4133,
+    "scheduled_days": 1.0,
+    "due_at_ms": 1800374400000,
+    "official_due_ms": 1800414568000,
+    "reps": 1,
+    "lapses": 1
+   }
+  },
+  {
+   "word_id": 134,
+   "kind": "review",
+   "rating": 2,
+   "now_ms": 1799172721000,
+   "input": {
+    "status": "RELEARNING",
+    "stability": 2.244,
+    "difficulty": 3.5661,
+    "last_review_at": 1799151121000,
+    "reps": 2,
+    "lapses": 1
+   },
+   "expected": {
+    "status": "REVIEW",
+    "stability": 2.244,
+    "difficulty": 5.714105729556838,
+    "scheduled_days": 2.0,
+    "due_at_ms": 1799337600000,
+    "official_due_ms": 1799345521000,
+    "reps": 3,
+    "lapses": 1,
+    "elapsed_days": 0.25
+   }
+  },
+  {
+   "word_id": 135,
+   "kind": "first",
+   "rating": 3,
+   "now_ms": 1801105901000,
+   "expected": {
+    "status": "LEARNING",
+    "stability": 2.3065,
+    "difficulty": 2.118103970459016,
+    "scheduled_days": 2.0,
+    "due_at_ms": 1801238400000,
+    "official_due_ms": 1801278701000,
+    "reps": 1,
+    "lapses": 0
+   }
+  },
+  {
+   "word_id": 136,
+   "kind": "review",
+   "rating": 4,
+   "now_ms": 1808561796000,
+   "input": {
+    "status": "RELEARNING",
+    "stability": 91.5772,
+    "difficulty": 7.4644,
+    "last_review_at": 1808484036000,
+    "reps": 2,
+    "lapses": 3
+   },
+   "expected": {
+    "status": "REVIEW",
+    "stability": 122.96843973506219,
+    "difficulty": 6.602349008256839,
+    "scheduled_days": 123.0,
+    "due_at_ms": 1819123200000,
+    "official_due_ms": 1819188996000,
+    "reps": 3,
+    "lapses": 3,
+    "elapsed_days": 0.9
+   }
+  },
+  {
+   "word_id": 137,
+   "kind": "first",
+   "rating": 1,
+   "now_ms": 1800461183000,
+   "expected": {
+    "status": "RELEARNING",
+    "stability": 0.212,
+    "difficulty": 6.4133,
+    "scheduled_days": 1.0,
+    "due_at_ms": 1800547200000,
+    "official_due_ms": 1800547583000,
+    "reps": 1,
+    "lapses": 1
+   }
+  },
+  {
+   "word_id": 138,
+   "kind": "review",
+   "rating": 2,
+   "now_ms": 1805102714000,
+   "input": {
+    "status": "LEARNING",
+    "stability": 144.2102,
+    "difficulty": 2.2839,
+    "last_review_at": 1805016314000,
+    "reps": 2,
+    "lapses": 0
+   },
+   "expected": {
+    "status": "REVIEW",
+    "stability": 145.99562543302184,
+    "difficulty": 4.862921619036838,
+    "scheduled_days": 146.0,
+    "due_at_ms": 1817654400000,
+    "official_due_ms": 1817717114000,
+    "reps": 3,
+    "lapses": 0,
+    "elapsed_days": 1.0
+   }
+  },
+  {
+   "word_id": 139,
+   "kind": "first",
+   "rating": 3,
+   "now_ms": 1799054302000,
+   "expected": {
+    "status": "LEARNING",
+    "stability": 2.3065,
+    "difficulty": 2.118103970459016,
+    "scheduled_days": 2.0,
+    "due_at_ms": 1799164800000,
+    "official_due_ms": 1799227102000,
+    "reps": 1,
+    "lapses": 0
+   }
+  },
+  {
+   "word_id": 140,
+   "kind": "review",
+   "rating": 4,
+   "now_ms": 1803851681000,
+   "input": {
+    "status": "LEARNING",
+    "stability": 143.6863,
+    "difficulty": 7.0968,
+    "last_review_at": 1803722081000,
+    "reps": 1,
+    "lapses": 2
+   },
+   "expected": {
+    "status": "REVIEW",
+    "stability": 146.17773346682844,
+    "difficulty": 6.111914218416839,
+    "scheduled_days": 146.0,
+    "due_at_ms": 1816444800000,
+    "official_due_ms": 1816466081000,
+    "reps": 2,
+    "lapses": 2,
+    "elapsed_days": 1.5
+   }
+  },
+  {
+   "word_id": 141,
+   "kind": "first",
+   "rating": 1,
+   "now_ms": 1808725616000,
+   "expected": {
+    "status": "RELEARNING",
+    "stability": 0.212,
+    "difficulty": 6.4133,
+    "scheduled_days": 1.0,
+    "due_at_ms": 1808755200000,
+    "official_due_ms": 1808812016000,
+    "reps": 1,
+    "lapses": 1
+   }
+  },
+  {
+   "word_id": 142,
+   "kind": "review",
+   "rating": 2,
+   "now_ms": 1799405993000,
+   "input": {
+    "status": "REVIEW",
+    "stability": 45.6925,
+    "difficulty": 1.1577,
+    "last_review_at": 1799233193000,
+    "reps": 4,
+    "lapses": 0
+   },
+   "expected": {
+    "status": "REVIEW",
+    "stability": 50.48738459608466,
+    "difficulty": 4.115297578116838,
+    "scheduled_days": 50.0,
+    "due_at_ms": 1803657600000,
+    "official_due_ms": 1803725993000,
+    "reps": 5,
+    "lapses": 0,
+    "elapsed_days": 2.0
+   }
+  },
+  {
+   "word_id": 143,
+   "kind": "first",
+   "rating": 3,
+   "now_ms": 1817341852000,
+   "expected": {
+    "status": "LEARNING",
+    "stability": 2.3065,
+    "difficulty": 2.118103970459016,
+    "scheduled_days": 2.0,
+    "due_at_ms": 1817481600000,
+    "official_due_ms": 1817514652000,
+    "reps": 1,
+    "lapses": 0
+   }
+  },
+  {
+   "word_id": 144,
+   "kind": "review",
+   "rating": 4,
+   "now_ms": 1807180009000,
+   "input": {
+    "status": "REVIEW",
+    "stability": 9.1137,
+    "difficulty": 2.2797,
+    "last_review_at": 1806903529000,
+    "reps": 2,
+    "lapses": 3
+   },
+   "expected": {
+    "status": "REVIEW",
+    "stability": 32.000466198565206,
+    "difficulty": 1.0,
+    "scheduled_days": 32.0,
+    "due_at_ms": 1809878400000,
+    "official_due_ms": 1809944809000,
+    "reps": 3,
+    "lapses": 3,
+    "elapsed_days": 3.2
+   }
+  },
+  {
+   "word_id": 145,
+   "kind": "first",
+   "rating": 1,
+   "now_ms": 1810766583000,
+   "expected": {
+    "status": "RELEARNING",
+    "stability": 0.212,
+    "difficulty": 6.4133,
+    "scheduled_days": 1.0,
+    "due_at_ms": 1810828800000,
+    "official_due_ms": 1810852983000,
+    "reps": 1,
+    "lapses": 1
+   }
+  },
+  {
+   "word_id": 146,
+   "kind": "review",
+   "rating": 2,
+   "now_ms": 1817822570000,
+   "input": {
+    "status": "RELEARNING",
+    "stability": 121.8543,
+    "difficulty": 6.1885,
+    "last_review_at": 1817476970000,
+    "reps": 1,
+    "lapses": 4
+   },
+   "expected": {
+    "status": "REVIEW",
+    "stability": 125.85699229495,
+    "difficulty": 7.4549770533968385,
+    "scheduled_days": 126.0,
+    "due_at_ms": 1828627200000,
+    "official_due_ms": 1828708970000,
+    "reps": 2,
+    "lapses": 4,
+    "elapsed_days": 4.0
+   }
+  },
+  {
+   "word_id": 147,
+   "kind": "first",
+   "rating": 3,
+   "now_ms": 1818432932000,
+   "expected": {
+    "status": "LEARNING",
+    "stability": 2.3065,
+    "difficulty": 2.118103970459016,
+    "scheduled_days": 2.0,
+    "due_at_ms": 1818604800000,
+    "official_due_ms": 1818605732000,
+    "reps": 1,
+    "lapses": 0
+   }
+  },
+  {
+   "word_id": 148,
+   "kind": "review",
+   "rating": 4,
+   "now_ms": 1808802185000,
+   "input": {
+    "status": "RELEARNING",
+    "stability": 45.8448,
+    "difficulty": 4.1241,
+    "last_review_at": 1808154185000,
+    "reps": 7,
+    "lapses": 1
+   },
+   "expected": {
+    "status": "REVIEW",
+    "stability": 80.51955357171776,
+    "difficulty": 2.1458764062368387,
+    "scheduled_days": 81.0,
+    "due_at_ms": 1815753600000,
+    "official_due_ms": 1815800585000,
+    "reps": 8,
+    "lapses": 1,
+    "elapsed_days": 7.5
+   }
+  },
+  {
+   "word_id": 149,
+   "kind": "first",
+   "rating": 1,
+   "now_ms": 1801093967000,
+   "expected": {
+    "status": "RELEARNING",
+    "stability": 0.212,
+    "difficulty": 6.4133,
+    "scheduled_days": 1.0,
+    "due_at_ms": 1801152000000,
+    "official_due_ms": 1801180367000,
+    "reps": 1,
+    "lapses": 1
+   }
+  },
+  {
+   "word_id": 150,
+   "kind": "review",
+   "rating": 2,
+   "now_ms": 1804419697000,
+   "input": {
+    "status": "LEARNING",
+    "stability": 92.7625,
+    "difficulty": 3.6792,
+    "last_review_at": 1803382897000,
+    "reps": 8,
+    "lapses": 0
+   },
+   "expected": {
+    "status": "REVIEW",
+    "stability": 111.02592058181422,
+    "difficulty": 5.789186780016839,
+    "scheduled_days": 111.0,
+    "due_at_ms": 1813939200000,
+    "official_due_ms": 1814010097000,
+    "reps": 9,
+    "lapses": 0,
+    "elapsed_days": 12.0
+   }
+  },
+  {
+   "word_id": 151,
+   "kind": "first",
+   "rating": 3,
+   "now_ms": 1812010543000,
+   "expected": {
+    "status": "LEARNING",
+    "stability": 2.3065,
+    "difficulty": 2.118103970459016,
+    "scheduled_days": 2.0,
+    "due_at_ms": 1812124800000,
+    "official_due_ms": 1812183343000,
+    "reps": 1,
+    "lapses": 0
+   }
+  },
+  {
+   "word_id": 152,
+   "kind": "review",
+   "rating": 4,
+   "now_ms": 1807272717000,
+   "input": {
+    "status": "LEARNING",
+    "stability": 110.0364,
+    "difficulty": 2.848,
+    "last_review_at": 1805544717000,
+    "reps": 5,
+    "lapses": 1
+   },
+   "expected": {
+    "status": "REVIEW",
+    "stability": 210.24441614082028,
+    "difficulty": 1.0,
+    "scheduled_days": 210.0,
+    "due_at_ms": 1825344000000,
+    "official_due_ms": 1825416717000,
+    "reps": 6,
+    "lapses": 1,
+    "elapsed_days": 20.0
+   }
+  },
+  {
+   "word_id": 153,
+   "kind": "first",
+   "rating": 1,
+   "now_ms": 1810055463000,
+   "expected": {
+    "status": "RELEARNING",
+    "stability": 0.212,
+    "difficulty": 6.4133,
+    "scheduled_days": 1.0,
+    "due_at_ms": 1810137600000,
+    "official_due_ms": 1810141863000,
+    "reps": 1,
+    "lapses": 1
+   }
+  },
+  {
+   "word_id": 154,
+   "kind": "review",
+   "rating": 2,
+   "now_ms": 1809536359000,
+   "input": {
+    "status": "REVIEW",
+    "stability": 149.9734,
+    "difficulty": 1.1463,
+    "last_review_at": 1805648359000,
+    "reps": 3,
+    "lapses": 0
+   },
+   "expected": {
+    "status": "REVIEW",
+    "stability": 229.0173113323292,
+    "difficulty": 4.107729726876839,
+    "scheduled_days": 229.0,
+    "due_at_ms": 1829318400000,
+    "official_due_ms": 1829321959000,
+    "reps": 4,
+    "lapses": 0,
+    "elapsed_days": 45.0
+   }
+  },
+  {
+   "word_id": 155,
+   "kind": "first",
+   "rating": 3,
+   "now_ms": 1815874756000,
+   "expected": {
+    "status": "LEARNING",
+    "stability": 2.3065,
+    "difficulty": 2.118103970459016,
+    "scheduled_days": 2.0,
+    "due_at_ms": 1816012800000,
+    "official_due_ms": 1816047556000,
+    "reps": 1,
+    "lapses": 0
+   }
+  },
+  {
+   "word_id": 156,
+   "kind": "review",
+   "rating": 4,
+   "now_ms": 1799563988000,
+   "input": {
+    "status": "REVIEW",
+    "stability": 79.7652,
+    "difficulty": 6.0109,
+    "last_review_at": 1790923988000,
+    "reps": 7,
+    "lapses": 3
+   },
+   "expected": {
+    "status": "REVIEW",
+    "stability": 306.3455596736431,
+    "difficulty": 4.663157041356839,
+    "scheduled_days": 306.0,
+    "due_at_ms": 1825948800000,
+    "official_due_ms": 1826002388000,
+    "reps": 8,
+    "lapses": 3,
+    "elapsed_days": 100.0
+   }
+  },
+  {
+   "word_id": 157,
+   "kind": "first",
+   "rating": 1,
+   "now_ms": 1804757586000,
+   "expected": {
+    "status": "RELEARNING",
+    "stability": 0.212,
+    "difficulty": 6.4133,
+    "scheduled_days": 1.0,
+    "due_at_ms": 1804780800000,
+    "official_due_ms": 1804843986000,
+    "reps": 1,
+    "lapses": 1
+   }
+  },
+  {
+   "word_id": 158,
+   "kind": "review",
+   "rating": 2,
+   "now_ms": 1805825172000,
+   "input": {
+    "status": "RELEARNING",
+    "stability": 71.3247,
+    "difficulty": 9.6206,
+    "last_review_at": 1805825172000,
+    "reps": 3,
+    "lapses": 0
+   },
+   "expected": {
+    "status": "REVIEW",
+    "stability": 71.3247,
+    "difficulty": 9.733364969256838,
+    "scheduled_days": 71.0,
+    "due_at_ms": 1811952000000,
+    "official_due_ms": 1811959572000,
+    "reps": 4,
+    "lapses": 0,
+    "elapsed_days": 0.0
+   }
+  },
+  {
+   "word_id": 159,
+   "kind": "first",
+   "rating": 3,
+   "now_ms": 1817174634000,
+   "expected": {
+    "status": "LEARNING",
+    "stability": 2.3065,
+    "difficulty": 2.118103970459016,
+    "scheduled_days": 2.0,
+    "due_at_ms": 1817308800000,
+    "official_due_ms": 1817347434000,
+    "reps": 1,
+    "lapses": 0
+   }
+  },
+  {
+   "word_id": 160,
+   "kind": "review",
+   "rating": 4,
+   "now_ms": 1803451585000,
+   "input": {
+    "status": "RELEARNING",
+    "stability": 124.6268,
+    "difficulty": 5.0958,
+    "last_review_at": 1803429985000,
+    "reps": 1,
+    "lapses": 5
+   },
+   "expected": {
+    "status": "REVIEW",
+    "stability": 163.9880195977315,
+    "difficulty": 3.442273265016838,
+    "scheduled_days": 164.0,
+    "due_at_ms": 1817568000000,
+    "official_due_ms": 1817621185000,
+    "reps": 2,
+    "lapses": 5,
+    "elapsed_days": 0.25
+   }
+  },
+  {
+   "word_id": 161,
+   "kind": "first",
+   "rating": 1,
+   "now_ms": 1805590177000,
+   "expected": {
+    "status": "RELEARNING",
+    "stability": 0.212,
+    "difficulty": 6.4133,
+    "scheduled_days": 1.0,
+    "due_at_ms": 1805644800000,
+    "official_due_ms": 1805676577000,
+    "reps": 1,
+    "lapses": 1
+   }
+  },
+  {
+   "word_id": 162,
+   "kind": "review",
+   "rating": 2,
+   "now_ms": 1810068330000,
+   "input": {
+    "status": "LEARNING",
+    "stability": 128.6362,
+    "difficulty": 8.859,
+    "last_review_at": 1809990570000,
+    "reps": 7,
+    "lapses": 0
+   },
+   "expected": {
+    "status": "REVIEW",
+    "stability": 128.6362,
+    "difficulty": 9.227779398696839,
+    "scheduled_days": 129.0,
+    "due_at_ms": 1821196800000,
+    "official_due_ms": 1821213930000,
+    "reps": 8,
+    "lapses": 0,
+    "elapsed_days": 0.9
+   }
+  },
+  {
+   "word_id": 163,
+   "kind": "first",
+   "rating": 3,
+   "now_ms": 1803629300000,
+   "expected": {
+    "status": "LEARNING",
+    "stability": 2.3065,
+    "difficulty": 2.118103970459016,
+    "scheduled_days": 2.0,
+    "due_at_ms": 1803744000000,
+    "official_due_ms": 1803802100000,
+    "reps": 1,
+    "lapses": 0
+   }
+  },
+  {
+   "word_id": 164,
+   "kind": "review",
+   "rating": 4,
+   "now_ms": 1808174319000,
+   "input": {
+    "status": "LEARNING",
+    "stability": 114.2643,
+    "difficulty": 7.18,
+    "last_review_at": 1808087919000,
+    "reps": 6,
+    "lapses": 5
+   },
+   "expected": {
+    "status": "REVIEW",
+    "stability": 116.79521960679389,
+    "difficulty": 6.222915781296838,
+    "scheduled_days": 117.0,
+    "due_at_ms": 1818259200000,
+    "official_due_ms": 1818283119000,
+    "reps": 7,
+    "lapses": 5,
+    "elapsed_days": 1.0
+   }
+  },
+  {
+   "word_id": 165,
+   "kind": "first",
+   "rating": 1,
+   "now_ms": 1813883840000,
+   "expected": {
+    "status": "RELEARNING",
+    "stability": 0.212,
+    "difficulty": 6.4133,
+    "scheduled_days": 1.0,
+    "due_at_ms": 1813939200000,
+    "official_due_ms": 1813970240000,
+    "reps": 1,
+    "lapses": 1
+   }
+  },
+  {
+   "word_id": 166,
+   "kind": "review",
+   "rating": 2,
+   "now_ms": 1810892318000,
+   "input": {
+    "status": "REVIEW",
+    "stability": 23.5991,
+    "difficulty": 9.521,
+    "last_review_at": 1810762718000,
+    "reps": 5,
+    "lapses": 1
+   },
+   "expected": {
+    "status": "REVIEW",
+    "stability": 24.00155916334064,
+    "difficulty": 9.667245847896838,
+    "scheduled_days": 24.0,
+    "due_at_ms": 1812902400000,
+    "official_due_ms": 1812965918000,
+    "reps": 6,
+    "lapses": 1,
+    "elapsed_days": 1.5
+   }
+  },
+  {
+   "word_id": 167,
+   "kind": "first",
+   "rating": 3,
+   "now_ms": 1806876743000,
+   "expected": {
+    "status": "LEARNING",
+    "stability": 2.3065,
+    "difficulty": 2.118103970459016,
+    "scheduled_days": 2.0,
+    "due_at_ms": 1807027200000,
+    "official_due_ms": 1807049543000,
+    "reps": 1,
+    "lapses": 0
+   }
+  },
+  {
+   "word_id": 168,
+   "kind": "review",
+   "rating": 4,
+   "now_ms": 1803651167000,
+   "input": {
+    "status": "REVIEW",
+    "stability": 46.6921,
+    "difficulty": 8.775,
+    "last_review_at": 1803478367000,
+    "reps": 8,
+    "lapses": 1
+   },
+   "expected": {
+    "status": "REVIEW",
+    "stability": 50.05718280787447,
+    "difficulty": 8.350890454296838,
+    "scheduled_days": 50.0,
+    "due_at_ms": 1807891200000,
+    "official_due_ms": 1807971167000,
+    "reps": 9,
+    "lapses": 1,
+    "elapsed_days": 2.0
+   }
+  },
+  {
+   "word_id": 169,
+   "kind": "first",
+   "rating": 1,
+   "now_ms": 1808539129000,
+   "expected": {
+    "status": "RELEARNING",
+    "stability": 0.212,
+    "difficulty": 6.4133,
+    "scheduled_days": 1.0,
+    "due_at_ms": 1808582400000,
+    "official_due_ms": 1808625529000,
+    "reps": 1,
+    "lapses": 1
+   }
+  },
+  {
+   "word_id": 170,
+   "kind": "review",
+   "rating": 2,
+   "now_ms": 1805564827000,
+   "input": {
+    "status": "RELEARNING",
+    "stability": 91.0936,
+    "difficulty": 9.1441,
+    "last_review_at": 1805288347000,
+    "reps": 1,
+    "lapses": 0
+   },
+   "expected": {
+    "status": "REVIEW",
+    "stability": 92.30898831743212,
+    "difficulty": 9.417042064356837,
+    "scheduled_days": 92.0,
+    "due_at_ms": 1813507200000,
+    "official_due_ms": 1813513627000,
+    "reps": 2,
+    "lapses": 0,
+    "elapsed_days": 3.2
+   }
+  },
+  {
+   "word_id": 171,
+   "kind": "first",
+   "rating": 3,
+   "now_ms": 1807076676000,
+   "expected": {
+    "status": "LEARNING",
+    "stability": 2.3065,
+    "difficulty": 2.118103970459016,
+    "scheduled_days": 2.0,
+    "due_at_ms": 1807200000000,
+    "official_due_ms": 1807249476000,
+    "reps": 1,
+    "lapses": 0
+   }
+  },
+  {
+   "word_id": 172,
+   "kind": "review",
+   "rating": 4,
+   "now_ms": 1809213797000,
+   "input": {
+    "status": "RELEARNING",
+    "stability": 109.7888,
+    "difficulty": 7.9764,
+    "last_review_at": 1808868197000,
+    "reps": 4,
+    "lapses": 0
+   },
+   "expected": {
+    "status": "REVIEW",
+    "stability": 117.74527646315208,
+    "difficulty": 7.285435549056838,
+    "scheduled_days": 118.0,
+    "due_at_ms": 1819382400000,
+    "official_due_ms": 1819408997000,
+    "reps": 5,
+    "lapses": 0,
+    "elapsed_days": 4.0
+   }
+  },
+  {
+   "word_id": 173,
+   "kind": "first",
+   "rating": 1,
+   "now_ms": 1815918590000,
+   "expected": {
+    "status": "RELEARNING",
+    "stability": 0.212,
+    "difficulty": 6.4133,
+    "scheduled_days": 1.0,
+    "due_at_ms": 1815926400000,
+    "official_due_ms": 1816004990000,
+    "reps": 1,
+    "lapses": 1
+   }
+  },
+  {
+   "word_id": 174,
+   "kind": "review",
+   "rating": 2,
+   "now_ms": 1815611764000,
+   "input": {
+    "status": "LEARNING",
+    "stability": 142.7553,
+    "difficulty": 1.6865,
+    "last_review_at": 1814963764000,
+    "reps": 4,
+    "lapses": 5
+   },
+   "expected": {
+    "status": "REVIEW",
+    "stability": 155.85687488615378,
+    "difficulty": 4.466339660196838,
+    "scheduled_days": 156.0,
+    "due_at_ms": 1829059200000,
+    "official_due_ms": 1829090164000,
+    "reps": 5,
+    "lapses": 5,
+    "elapsed_days": 7.5
+   }
+  },
+  {
+   "word_id": 175,
+   "kind": "first",
+   "rating": 3,
+   "now_ms": 1811884146000,
+   "expected": {
+    "status": "LEARNING",
+    "stability": 2.3065,
+    "difficulty": 2.118103970459016,
+    "scheduled_days": 2.0,
+    "due_at_ms": 1812038400000,
+    "official_due_ms": 1812056946000,
+    "reps": 1,
+    "lapses": 0
+   }
+  },
+  {
+   "word_id": 176,
+   "kind": "review",
+   "rating": 4,
+   "now_ms": 1815320265000,
+   "input": {
+    "status": "LEARNING",
+    "stability": 138.0892,
+    "difficulty": 9.3568,
+    "last_review_at": 1814283465000,
+    "reps": 6,
+    "lapses": 3
+   },
+   "expected": {
+    "status": "REVIEW",
+    "stability": 150.2750835887025,
+    "difficulty": 9.127100902416837,
+    "scheduled_days": 150.0,
+    "due_at_ms": 1828195200000,
+    "official_due_ms": 1828280265000,
+    "reps": 7,
+    "lapses": 3,
+    "elapsed_days": 12.0
+   }
+  },
+  {
+   "word_id": 177,
+   "kind": "first",
+   "rating": 1,
+   "now_ms": 1817168901000,
+   "expected": {
+    "status": "RELEARNING",
+    "stability": 0.212,
+    "difficulty": 6.4133,
+    "scheduled_days": 1.0,
+    "due_at_ms": 1817222400000,
+    "official_due_ms": 1817255301000,
+    "reps": 1,
+    "lapses": 1
+   }
+  },
+  {
+   "word_id": 178,
+   "kind": "review",
+   "rating": 2,
+   "now_ms": 1803621742000,
+   "input": {
+    "status": "REVIEW",
+    "stability": 141.5728,
+    "difficulty": 2.7818,
+    "last_review_at": 1801893742000,
+    "reps": 6,
+    "lapses": 1
+   },
+   "expected": {
+    "status": "REVIEW",
+    "stability": 173.24671647128284,
+    "difficulty": 5.193450841176839,
+    "scheduled_days": 173.0,
+    "due_at_ms": 1818518400000,
+    "official_due_ms": 1818568942000,
+    "reps": 7,
+    "lapses": 1,
+    "elapsed_days": 20.0
+   }
+  },
+  {
+   "word_id": 179,
+   "kind": "first",
+   "rating": 3,
+   "now_ms": 1804671478000,
+   "expected": {
+    "status": "LEARNING",
+    "stability": 2.3065,
+    "difficulty": 2.118103970459016,
+    "scheduled_days": 2.0,
+    "due_at_ms": 1804780800000,
+    "official_due_ms": 1804844278000,
+    "reps": 1,
+    "lapses": 0
+   }
+  },
+  {
+   "word_id": 180,
+   "kind": "review",
+   "rating": 4,
+   "now_ms": 1814493517000,
+   "input": {
+    "status": "REVIEW",
+    "stability": 139.4895,
+    "difficulty": 6.1685,
+    "last_review_at": 1810605517000,
+    "reps": 6,
+    "lapses": 2
+   },
+   "expected": {
+    "status": "REVIEW",
+    "stability": 260.5427816804589,
+    "difficulty": 4.873419617196838,
+    "scheduled_days": 261.0,
+    "due_at_ms": 1837008000000,
+    "official_due_ms": 1837043917000,
+    "reps": 7,
+    "lapses": 2,
+    "elapsed_days": 45.0
+   }
+  },
+  {
+   "word_id": 181,
+   "kind": "first",
+   "rating": 1,
+   "now_ms": 1814476372000,
+   "expected": {
+    "status": "RELEARNING",
+    "stability": 0.212,
+    "difficulty": 6.4133,
+    "scheduled_days": 1.0,
+    "due_at_ms": 1814544000000,
+    "official_due_ms": 1814562772000,
+    "reps": 1,
+    "lapses": 1
+   }
+  },
+  {
+   "word_id": 182,
+   "kind": "review",
+   "rating": 2,
+   "now_ms": 1814630881000,
+   "input": {
+    "status": "RELEARNING",
+    "stability": 38.6299,
+    "difficulty": 1.1691,
+    "last_review_at": 1805990881000,
+    "reps": 5,
+    "lapses": 4
+   },
+   "expected": {
+    "status": "REVIEW",
+    "stability": 160.89324883974885,
+    "difficulty": 4.122865429356839,
+    "scheduled_days": 161.0,
+    "due_at_ms": 1828540800000,
+    "official_due_ms": 1828541281000,
+    "reps": 6,
+    "lapses": 4,
+    "elapsed_days": 100.0
+   }
+  },
+  {
+   "word_id": 183,
+   "kind": "first",
+   "rating": 3,
+   "now_ms": 1806921499000,
+   "expected": {
+    "status": "LEARNING",
+    "stability": 2.3065,
+    "difficulty": 2.118103970459016,
+    "scheduled_days": 2.0,
+    "due_at_ms": 1807027200000,
+    "official_due_ms": 1807094299000,
+    "reps": 1,
+    "lapses": 0
+   }
+  },
+  {
+   "word_id": 184,
+   "kind": "review",
+   "rating": 4,
+   "now_ms": 1811273055000,
+   "input": {
+    "status": "RELEARNING",
+    "stability": 128.7215,
+    "difficulty": 1.1008,
+    "last_review_at": 1811273055000,
+    "reps": 5,
+    "lapses": 3
+   },
+   "expected": {
+    "status": "REVIEW",
+    "stability": 169.01605489070732,
+    "difficulty": 1.0,
+    "scheduled_days": 169.0,
+    "due_at_ms": 1825862400000,
+    "official_due_ms": 1825874655000,
+    "reps": 6,
+    "lapses": 3,
+    "elapsed_days": 0.0
+   }
+  },
+  {
+   "word_id": 185,
+   "kind": "first",
+   "rating": 1,
+   "now_ms": 1814780503000,
+   "expected": {
+    "status": "RELEARNING",
+    "stability": 0.212,
+    "difficulty": 6.4133,
+    "scheduled_days": 1.0,
+    "due_at_ms": 1814803200000,
+    "official_due_ms": 1814866903000,
+    "reps": 1,
+    "lapses": 1
+   }
+  },
+  {
+   "word_id": 186,
+   "kind": "review",
+   "rating": 2,
+   "now_ms": 1814667018000,
+   "input": {
+    "status": "LEARNING",
+    "stability": 57.8542,
+    "difficulty": 9.8438,
+    "last_review_at": 1814645418000,
+    "reps": 8,
+    "lapses": 0
+   },
+   "expected": {
+    "status": "REVIEW",
+    "stability": 57.8542,
+    "difficulty": 9.881535530376837,
+    "scheduled_days": 58.0,
+    "due_at_ms": 1819641600000,
+    "official_due_ms": 1819678218000,
+    "reps": 9,
+    "lapses": 0,
+    "elapsed_days": 0.25
+   }
+  },
+  {
+   "word_id": 187,
+   "kind": "first",
+   "rating": 3,
+   "now_ms": 1818203262000,
+   "expected": {
+    "status": "LEARNING",
+    "stability": 2.3065,
+    "difficulty": 2.118103970459016,
+    "scheduled_days": 2.0,
+    "due_at_ms": 1818345600000,
+    "official_due_ms": 1818376062000,
+    "reps": 1,
+    "lapses": 0
+   }
+  },
+  {
+   "word_id": 188,
+   "kind": "review",
+   "rating": 4,
+   "now_ms": 1813436087000,
+   "input": {
+    "status": "LEARNING",
+    "stability": 118.746,
+    "difficulty": 2.2298,
+    "last_review_at": 1813358327000,
+    "reps": 6,
+    "lapses": 4
+   },
+   "expected": {
+    "status": "REVIEW",
+    "stability": 156.74762524584256,
+    "difficulty": 1.0,
+    "scheduled_days": 157.0,
+    "due_at_ms": 1826985600000,
+    "official_due_ms": 1827000887000,
+    "reps": 7,
+    "lapses": 4,
+    "elapsed_days": 0.9
+   }
+  },
+  {
+   "word_id": 189,
+   "kind": "first",
+   "rating": 1,
+   "now_ms": 1809357745000,
+   "expected": {
+    "status": "RELEARNING",
+    "stability": 0.212,
+    "difficulty": 6.4133,
+    "scheduled_days": 1.0,
+    "due_at_ms": 1809360000000,
+    "official_due_ms": 1809444145000,
+    "reps": 1,
+    "lapses": 1
+   }
+  },
+  {
+   "word_id": 190,
+   "kind": "review",
+   "rating": 2,
+   "now_ms": 1810543782000,
+   "input": {
+    "status": "REVIEW",
+    "stability": 74.2412,
+    "difficulty": 5.132,
+    "last_review_at": 1810457382000,
+    "reps": 3,
+    "lapses": 4
+   },
+   "expected": {
+    "status": "REVIEW",
+    "stability": 75.57941425651931,
+    "difficulty": 6.753623120496838,
+    "scheduled_days": 76.0,
+    "due_at_ms": 1817049600000,
+    "official_due_ms": 1817110182000,
+    "reps": 4,
+    "lapses": 4,
+    "elapsed_days": 1.0
+   }
+  },
+  {
+   "word_id": 191,
+   "kind": "first",
+   "rating": 3,
+   "now_ms": 1817121236000,
+   "expected": {
+    "status": "LEARNING",
+    "stability": 2.3065,
+    "difficulty": 2.118103970459016,
+    "scheduled_days": 2.0,
+    "due_at_ms": 1817222400000,
+    "official_due_ms": 1817294036000,
+    "reps": 1,
+    "lapses": 0
+   }
+  },
+  {
+   "word_id": 192,
+   "kind": "review",
+   "rating": 4,
+   "now_ms": 1804712719000,
+   "input": {
+    "status": "REVIEW",
+    "stability": 133.1253,
+    "difficulty": 3.1694,
+    "last_review_at": 1804583119000,
+    "reps": 2,
+    "lapses": 2
+   },
+   "expected": {
+    "status": "REVIEW",
+    "stability": 138.1861863804591,
+    "difficulty": 1.0,
+    "scheduled_days": 138.0,
+    "due_at_ms": 1816617600000,
+    "official_due_ms": 1816635919000,
+    "reps": 3,
+    "lapses": 2,
+    "elapsed_days": 1.5
+   }
+  },
+  {
+   "word_id": 193,
+   "kind": "first",
+   "rating": 1,
+   "now_ms": 1817570985000,
+   "expected": {
+    "status": "RELEARNING",
+    "stability": 0.212,
+    "difficulty": 6.4133,
+    "scheduled_days": 1.0,
+    "due_at_ms": 1817654400000,
+    "official_due_ms": 1817657385000,
+    "reps": 1,
+    "lapses": 1
+   }
+  },
+  {
+   "word_id": 194,
+   "kind": "review",
+   "rating": 2,
+   "now_ms": 1800246213000,
+   "input": {
+    "status": "RELEARNING",
+    "stability": 52.1377,
+    "difficulty": 6.2712,
+    "last_review_at": 1800073413000,
+    "reps": 5,
+    "lapses": 3
+   },
+   "expected": {
+    "status": "REVIEW",
+    "stability": 54.3973185006446,
+    "difficulty": 7.509877167216839,
+    "scheduled_days": 54.0,
+    "due_at_ms": 1804867200000,
+    "official_due_ms": 1804911813000,
+    "reps": 6,
+    "lapses": 3,
+    "elapsed_days": 2.0
+   }
+  },
+  {
+   "word_id": 195,
+   "kind": "first",
+   "rating": 3,
+   "now_ms": 1808818046000,
+   "expected": {
+    "status": "LEARNING",
+    "stability": 2.3065,
+    "difficulty": 2.118103970459016,
+    "scheduled_days": 2.0,
+    "due_at_ms": 1808928000000,
+    "official_due_ms": 1808990846000,
+    "reps": 1,
+    "lapses": 0
+   }
+  },
+  {
+   "word_id": 196,
+   "kind": "review",
+   "rating": 4,
+   "now_ms": 1797999780000,
+   "input": {
+    "status": "RELEARNING",
+    "stability": 115.1708,
+    "difficulty": 1.1492,
+    "last_review_at": 1797723300000,
+    "reps": 6,
+    "lapses": 4
+   },
+   "expected": {
+    "status": "REVIEW",
+    "stability": 134.55691317957516,
+    "difficulty": 1.0,
+    "scheduled_days": 135.0,
+    "due_at_ms": 1809619200000,
+    "official_due_ms": 1809663780000,
+    "reps": 7,
+    "lapses": 4,
+    "elapsed_days": 3.2
+   }
+  },
+  {
+   "word_id": 197,
+   "kind": "first",
+   "rating": 1,
+   "now_ms": 1811200899000,
+   "expected": {
+    "status": "RELEARNING",
+    "stability": 0.212,
+    "difficulty": 6.4133,
+    "scheduled_days": 1.0,
+    "due_at_ms": 1811260800000,
+    "official_due_ms": 1811287299000,
+    "reps": 1,
+    "lapses": 1
+   }
+  },
+  {
+   "word_id": 198,
+   "kind": "review",
+   "rating": 2,
+   "now_ms": 1802518780000,
+   "input": {
+    "status": "LEARNING",
+    "stability": 28.3724,
+    "difficulty": 3.1369,
+    "last_review_at": 1802173180000,
+    "reps": 7,
+    "lapses": 3
+   },
+   "expected": {
+    "status": "REVIEW",
+    "stability": 36.295705613342875,
+    "difficulty": 5.429182768836839,
+    "scheduled_days": 36.0,
+    "due_at_ms": 1805558400000,
+    "official_due_ms": 1805629180000,
+    "reps": 8,
+    "lapses": 3,
+    "elapsed_days": 4.0
+   }
+  },
+  {
+   "word_id": 199,
+   "kind": "first",
+   "rating": 3,
+   "now_ms": 1799959823000,
+   "expected": {
+    "status": "LEARNING",
+    "stability": 2.3065,
+    "difficulty": 2.118103970459016,
+    "scheduled_days": 2.0,
+    "due_at_ms": 1800115200000,
+    "official_due_ms": 1800132623000,
+    "reps": 1,
+    "lapses": 0
+   }
+  },
+  {
+   "word_id": 200,
+   "kind": "review",
+   "rating": 4,
+   "now_ms": 1803176783000,
+   "input": {
+    "status": "LEARNING",
+    "stability": 144.5502,
+    "difficulty": 9.8205,
+    "last_review_at": 1802528783000,
+    "reps": 5,
+    "lapses": 4
+   },
+   "expected": {
+    "status": "REVIEW",
+    "stability": 149.70823494833343,
+    "difficulty": 9.745747833996836,
+    "scheduled_days": 150.0,
+    "due_at_ms": 1816099200000,
+    "official_due_ms": 1816136783000,
+    "reps": 6,
+    "lapses": 4,
+    "elapsed_days": 7.5
+   }
+  }
+ ]
+}

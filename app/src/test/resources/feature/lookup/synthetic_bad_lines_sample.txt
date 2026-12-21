@@ -1,0 +1,15 @@
+###Title
+坏行样例词典
+###Author
+A11a
+
+good|well
+adj. 好的（有效词条）
+
+|orphan-alias
+这是一条空词头坏行
+
+missing-def
+
+cancel
+v. 取消（合成）

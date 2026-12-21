@@ -1,0 +1,21 @@
+###Title
+合成样例词典
+###Description
+A11a 合成样本（自撰内容，非真实词典）
+###Author
+A11a Test Author
+###Email
+sample@example.invalid
+###Website
+https://example.invalid/sample
+###Copyright
+Synthetic sample for tests only
+
+good|well|best
+adj. 好的；优良的<br /><b>n.</b> 好处，利益<br /><i>adv.</i> <font color="#CC0000">well</font> 好地
+
+apple|apples
+n. 苹果（合成释义）<br />a round fruit
+
+cancel
+v. 取消；撤销<br /><b>cancel</b> a plan
