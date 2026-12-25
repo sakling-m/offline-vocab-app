@@ -1,0 +1,2 @@
+# 测试样本含 CRLF/BOM/UTF-16 等原始字节，禁止 Git 换行转换，否则 SHA-256 校验失败
+app/src/test/resources/** -text
